@@ -124,6 +124,17 @@
       "error": ""
     },
     {
+      "entry": "skills/skills/mirrord-replay/SKILL.md",
+      "path": "skills/skills/mirrord-replay",
+      "name": "mirrord-replay",
+      "description": "",
+      "content": "",
+      "contentTruncated": false,
+      "sourceUrl": "https://github.com/metalbear-co/mirrord/blob/main/skills/skills/mirrord-replay/SKILL.md",
+      "installUrl": "https://github.com/metalbear-co/mirrord/tree/main/skills/skills/mirrord-replay",
+      "error": ""
+    },
+    {
       "entry": "skills/skills/mirrord-temporal/SKILL.md",
       "path": "skills/skills/mirrord-temporal",
       "name": "mirrord-temporal",
