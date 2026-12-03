@@ -168,6 +168,17 @@
       "error": ""
     },
     {
+      "entry": "plugins/dotnet-blazor/skills/add-aspire-to-blazor/SKILL.md",
+      "path": "plugins/dotnet-blazor/skills/add-aspire-to-blazor",
+      "name": "add-aspire-to-blazor",
+      "description": "",
+      "content": "",
+      "contentTruncated": false,
+      "sourceUrl": "https://github.com/dotnet/skills/blob/main/plugins/dotnet-blazor/skills/add-aspire-to-blazor/SKILL.md",
+      "installUrl": "https://github.com/dotnet/skills/tree/main/plugins/dotnet-blazor/skills/add-aspire-to-blazor",
+      "error": ""
+    },
+    {
       "entry": "plugins/dotnet-blazor/skills/author-component/SKILL.md",
       "path": "plugins/dotnet-blazor/skills/author-component",
       "name": "author-component",
@@ -1089,17 +1100,6 @@
       "contentTruncated": false,
       "sourceUrl": "https://github.com/dotnet/skills/blob/main/plugins/dotnet-test/skills/test-tagging/SKILL.md",
       "installUrl": "https://github.com/dotnet/skills/tree/main/plugins/dotnet-test/skills/test-tagging",
-      "error": ""
-    },
-    {
-      "entry": "plugins/dotnet-test/skills/test-value-evidence/SKILL.md",
-      "path": "plugins/dotnet-test/skills/test-value-evidence",
-      "name": "test-value-evidence",
-      "description": "",
-      "content": "",
-      "contentTruncated": false,
-      "sourceUrl": "https://github.com/dotnet/skills/blob/main/plugins/dotnet-test/skills/test-value-evidence/SKILL.md",
-      "installUrl": "https://github.com/dotnet/skills/tree/main/plugins/dotnet-test/skills/test-value-evidence",
       "error": ""
     }
   ]
