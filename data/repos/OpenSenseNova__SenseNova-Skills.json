@@ -652,6 +652,17 @@
       "error": ""
     },
     {
+      "entry": "skills/sn-image-to-layers/SKILL.md",
+      "path": "skills/sn-image-to-layers",
+      "name": "sn-image-to-layers",
+      "description": "",
+      "content": "",
+      "contentTruncated": false,
+      "sourceUrl": "https://github.com/OpenSenseNova/SenseNova-Skills/blob/main/skills/sn-image-to-layers/SKILL.md",
+      "installUrl": "https://github.com/OpenSenseNova/SenseNova-Skills/tree/main/skills/sn-image-to-layers",
+      "error": ""
+    },
+    {
       "entry": "skills/sn-infographic/SKILL.md",
       "path": "skills/sn-infographic",
       "name": "sn-infographic",

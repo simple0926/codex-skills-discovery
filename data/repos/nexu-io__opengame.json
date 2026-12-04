@@ -58,6 +58,17 @@
       "error": ""
     },
     {
+      "entry": ".agents/skills/opengame-original-remake/SKILL.md",
+      "path": ".agents/skills/opengame-original-remake",
+      "name": "opengame-original-remake",
+      "description": "",
+      "content": "---\nname: opengame-original-remake\ndescription: >-\n  Thin entry router for OpenGame Clean-Room Original Remake: transforms a built-in template copy or reference genre into a detached, scratch-authored, store-ready original game backed by provenance.json and server-side compliance verification (`openmotion_game_compliance_audit` / `opendesign_verify(studio=\"game\", verifier=\"compliance\")`). Trigger when the user explicitly requests original remake, de-templating, IP/copyright audit, or commercial store submission on a built-in template copy. Do NOT trigger for casual non-commercial remixes, brand-new 0->1 scratch games, cover-only updates, or legal advice requests.\n---\n\n# OpenGame Clean-Room Original Remake (`opengame-original-remake`)\n\nThis Skill is a thin standalone entry point. The **single authoritative specification** lives at:\n- Repository reference: [`skills/openmotion-game/references/game-original-remake.md`](../../../skills/openmotion-game/references/game-original-remake.md)\n- MCP workflow resource: `openmotion://workflow/game/remake` (or `opendesign://workflow/game/remake` under Kernel v2)\n\n## Routing & Execution Rules\n\n1. **Read the canonical spec first:** Load `openmotion://workflow/game/remake` (or `skills/openmotion-game/references/game-original-remake.md`) before planning or writing code. Do not rely on memory or duplicate rules here.\n2. **Respect trigger boundaries:**\n   - Keep read-only copyright/risk Q&A read-only (optionally call read-only `openmotion_game_compliance_audit(id, triage=true)` / `opendesign_verify(studio=\"game\", verifier=\"compliance\", params={ triage: true })`).\n   - Do not hijack casual non-commercial remixes or brand-new 0→1 scratch games.\n   - On existing scratch games, run triage first: **Green** skips rewrite, **Yellow** patches store compliance surgically in place and calls `set_status(\"ready\")`, **Red** warns with concrete reasons and detaches into a new project via `openmotion_game_create` / `opendesign_project_write(action=\"create\", studio=\"game\")`.\n3. **Complete all 5 stages end-to-end inside Studio:** Use server-side `openmotion_game_compliance_audit` (Kernel v2: `opendesign_verify(studio=\"game\", verifier=\"compliance\")`) for audit + `fileDigests` + `COMMERCIAL_AUDIT.md`, write files via `openmotion_game_write_files` / `opendesign_file_write`, verify with `validate` + `playtest` + `capture_cover`, mark `ready`, and present the finished game.\n4. **Honest framing:** Always present as **Clean-Room Original Remake (`原创商业重制`)** — never \"copyright laundering / 洗版权\" — and state clearly that automated checks are technical pre-submission aids, not legal advice.\n",
+      "contentTruncated": false,
+      "sourceUrl": "https://github.com/nexu-io/opengame/blob/main/.agents/skills/opengame-original-remake/SKILL.md",
+      "installUrl": "https://github.com/nexu-io/opengame/tree/main/.agents/skills/opengame-original-remake",
+      "error": ""
+    },
+    {
       "entry": ".agents/skills/opengame-template-cover/SKILL.md",
       "path": ".agents/skills/opengame-template-cover",
       "name": "opengame-template-cover",
@@ -282,8 +293,8 @@
       "path": "library/design/skills/card-xiaohongshu",
       "name": "card-xiaohongshu",
       "description": "Xiaohongshu-style knowledge cards, arranged as a swipeable multi-card carousel.",
-      "content": "---\nname: card-xiaohongshu\nzh_name: \"小红书图文卡片\"\nen_name: \"Xiaohongshu Card\"\nemoji: \"📱\"\ndescription: \"Xiaohongshu-style knowledge cards, arranged as a swipeable multi-card carousel.\"\nzh_description: \"小红书风格知识卡片, 多张联排可滑动浏览\"\nen_description: \"Xiaohongshu-style knowledge cards, arranged as a swipeable multi-card carousel.\"\ncategory: card\nscenario: marketing\naspect_hint: \"1080×1440 (3:4)\"\nfeatured: 24\ntags: [\"xhs\", \"小红书\", \"carousel\", \"图文\"]\nexample_id: sample-xhs-ai-habits\nexample_name: \"小红书图文卡 · AI 工具习惯\"\nexample_format: markdown\nexample_tagline: \"7 张连排, 莫兰迪渐变\"\nexample_desc: \"干货卡片合集, 适合截图发小红书 / 朋友圈\"\nod:\n  mode: prototype\n  surface: web\n  platform: desktop\n  scenario: marketing\n  upstream: \"https://github.com/nexu-io/html-anything\"\n  preview:\n    type: html\n    entry: index.html\n    reload: debounce-100\n  design_system:\n    requires: false\n  example_prompt: \"Use the Xiaohongshu Card template to turn my content into a Xiaohongshu-style swipeable knowledge-card carousel. Preserve the template's visual signature, use real content and data, and avoid lorem ipsum or placeholder images.\"\n  example_prompt_i18n:\n    zh-CN: \"用「小红书图文卡片」模板把我的内容做成一份「小红书风格知识卡片, 多张联排可滑动浏览」。保持模板的视觉签名，使用真实内容和数据，避免 lorem ipsum 和占位图片。\"\n---\n\n【模板: 小红书图文卡片】\n- 输出 N 张连续卡片, 每张 `w-[1080px] h-[1440px]`, 用 flex 纵向排列方便整体截图也方便单张截图。N 由【用户内容】信息量决定: 短内容 3-6 张起步, 长内容应更多 (小红书平台单帖最多 18 图, 通常 9 张以内最佳); 一张卡只承载一个核心观点。\n- 第一张是封面: 巨大的标题 + 1 行副标题 + 一个吸引人的标签 (类似 \"干货预警\" / \"建议收藏\")。\n- 中间几张展开正文, 每张一个核心观点, 配 emoji + 短句 + 1-2 个例子。\n- 最后一张是总结 + 行动号召 (关注 / 收藏 / 评论)。\n- 配色: 选择柔和的莫兰迪色或粉色系; 元素圆润, 大量留白。\n- 字号大、行距宽、对比强（小红书在手机上看, 小字根本看不清）。\n- 每张卡片右下角小水印 (作者名 / 日期)。\n",
-      "contentTruncated": false,
+      "content": "---\nname: card-xiaohongshu\nzh_name: \"小红书图文卡片\"\nen_name: \"Xiaohongshu Card\"\nemoji: \"📱\"\ndescription: \"Xiaohongshu-style knowledge cards, arranged as a swipeable multi-card carousel.\"\nzh_description: \"小红书风格知识卡片, 多张联排可滑动浏览\"\nen_description: \"Xiaohongshu-style knowledge cards, arranged as a swipeable multi-card carousel.\"\ncategory: card\nscenario: marketing\naspect_hint: \"1080×1440 (3:4)\"\nfeatured: 24\ntags: [\"xhs\", \"小红书\", \"carousel\", \"图文\"]\nexample_id: sample-xhs-ai-habits\nexample_name: \"小红书图文卡 · AI 工具习惯\"\nexample_format: markdown\nexample_tagline: \"7 张连排, 莫兰迪渐变\"\nexample_desc: \"干货卡片合集, 适合截图发小红书 / 朋友圈\"\nod:\n  mode: prototype\n  surface: web\n  platform: desktop\n  scenario: marketing\n  upstream: \"https://github.com/nexu-io/html-anything\"\n  preview:\n    type: html\n    entry: index.html\n    reload: debounce-100\n  design_system:\n    requires: false\n  example_prompt: \"Use the Xiaohongshu Card template to turn my content into a Xiaohongshu-style swipeable knowledge-card carousel. Preserve the template's visual signature, use real content and data, and avoid lorem ipsum or placeholder images.\"\n  example_prompt_i18n:\n    zh-CN: \"用「小红书图文卡片」模板把我的内容做成一份「小红书风格知识卡片, 多张联排可滑动浏览」。保持模板的视觉签名，使用真实内容和数据，避免 lorem ipsum 和占位图片。\"\n---\n\n【模板: 小红书图文卡片】\n- 输出 N 张连续卡片, 每张 `w-[1080px] ",
+      "contentTruncated": true,
       "sourceUrl": "https://github.com/nexu-io/opengame/blob/main/library/design/skills/card-xiaohongshu/SKILL.md",
       "installUrl": "https://github.com/nexu-io/opengame/tree/main/library/design/skills/card-xiaohongshu",
       "error": ""
@@ -292,9 +303,9 @@
       "entry": "library/design/skills/chat-motion-overlay/SKILL.md",
       "path": "library/design/skills/chat-motion-overlay",
       "name": "chat-motion-overlay",
-      "description": "Generate configurable chat motion overlays from a transcript or screenshot, including plain bubble scenes, app-style chat containers, optional device frames, preset or uploaded avatars, nickname display rules, and transparent-video-ready Remotion bundles. Use when Codex needs to create reusable short-form chat clips for Douyin, demo videos, story reenactments, social-message proof scenes, or embeddable alpha overlays for Hyperframe and Remotion workflows.",
-      "content": "---\nname: chat-motion-overlay\ndescription: Generate configurable chat motion overlays from a transcript or screenshot, including plain bubble scenes, app-style chat containers, optional device frames, preset or uploaded avatars, nickname display rules, and transparent-video-ready Remotion bundles. Use when Codex needs to create reusable short-form chat clips for Douyin, demo videos, story reenactments, social-message proof scenes, or embeddable alpha overlays for Hyperframe and Remotion workflows.\ntriggers:\n  - \"chat motion overlay\"\n  - \"animated chat\"\n  - \"chat bubbles\"\n  - \"message overlay\"\n  - \"transparent chat video\"\n  - \"微信聊天动效\"\n  - \"聊天气泡动效\"\n  - \"透明聊天视频\"\nod:\n  mode: utility\n  category: animation-motion\n  design_system:\n    requires: false\n---\n\n# Chat Motion Overlay\n\nTurn chat content into a configurable motion overlay clip instead of a single hard-coded WeChat mock.\n\n## Workflow\n\n1. Normalize the chat input.\n   - If the user gives a screenshot, extract the visible messages into the transcript format in `references/input-format.md`.\n   - If the user gives plain text, keep one message per beat and preserve exact wording when authenticity matters.\n   - For screenshots, use visible avatars as clues for participant count and message grouping, but do not crop or recreate avatar images by default. Infer participants and sides, then render with preset avatars unless the user provides avatar files or explicitly requests screenshot-derived avatars.\n\n2. Choose a scene config.\n   - Read `references/config-schema.md`.\n   - Decide container style, avatar mode, device frame, nickname mode, and delivery format before generating the bundle.\n   - When the user has not provided enough information, follow the question policy in `references/question-strategy.md`.\n\n3. Build the scene spec.\n   - Run `scripts/build_chat_overlay_spec.py` with a transcript and optional config JSON.\n   - The script outputs a single JSON spec that Remotion can render directly.\n\n4. Prepare a renderable bundle.\n   - Run `scripts/prepare_chat_overlay_bundle.py`.\n   - It copies the Remotion template, injects `src/chatSpec.ts`, and copies any uploaded avatar files into `public/`.\n\n5. Render the target output.\n   - Use the exact export commands in `references/output-modes.md`.\n   - Prefer `MOV（透明背景",
-      "contentTruncated": true,
+      "description": "",
+      "content": "",
+      "contentTruncated": false,
       "sourceUrl": "https://github.com/nexu-io/opengame/blob/main/library/design/skills/chat-motion-overlay/SKILL.md",
       "installUrl": "https://github.com/nexu-io/opengame/tree/main/library/design/skills/chat-motion-overlay",
       "error": ""
@@ -1089,17 +1100,6 @@
       "contentTruncated": false,
       "sourceUrl": "https://github.com/nexu-io/opengame/blob/main/library/design/skills/minimax-docx/SKILL.md",
       "installUrl": "https://github.com/nexu-io/opengame/tree/main/library/design/skills/minimax-docx",
-      "error": ""
-    },
-    {
-      "entry": "library/design/skills/minimax-pdf/SKILL.md",
-      "path": "library/design/skills/minimax-pdf",
-      "name": "minimax-pdf",
-      "description": "",
-      "content": "",
-      "contentTruncated": false,
-      "sourceUrl": "https://github.com/nexu-io/opengame/blob/main/library/design/skills/minimax-pdf/SKILL.md",
-      "installUrl": "https://github.com/nexu-io/opengame/tree/main/library/design/skills/minimax-pdf",
       "error": ""
     }
   ]
