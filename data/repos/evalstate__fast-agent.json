@@ -3,14 +3,14 @@
   "treeTruncated": false,
   "skills": [
     {
-      "entry": "design/fast-agent-system/SKILL.md",
-      "path": "design/fast-agent-system",
+      "entry": "docs/design/fast-agent-system/SKILL.md",
+      "path": "docs/design/fast-agent-system",
       "name": "fast-agent-design",
       "description": "Use this skill to generate well-branded interfaces and assets for fast-agent, either for production or throwaway prototypes/mocks/etc. Contains essential design guidelines, colors, type, fonts, assets, and UI kit components for protoyping.",
       "content": "---\nname: fast-agent-design\ndescription: Use this skill to generate well-branded interfaces and assets for fast-agent, either for production or throwaway prototypes/mocks/etc. Contains essential design guidelines, colors, type, fonts, assets, and UI kit components for protoyping.\nuser-invocable: true\n---\n\nRead the readme.md file within this skill, and explore the other available files.\nIf creating visual artifacts (slides, mocks, throwaway prototypes, etc), copy assets out and create static HTML files for the user to view. If working on production code, you can copy assets and read the rules here to become an expert in designing with this brand.\nIf the user invokes this skill without any other guidance, ask them what they want to build or design, ask some questions, and act as an expert designer who outputs HTML artifacts _or_ production code, depending on the need.\n",
       "contentTruncated": false,
-      "sourceUrl": "https://github.com/evalstate/fast-agent/blob/main/design/fast-agent-system/SKILL.md",
-      "installUrl": "https://github.com/evalstate/fast-agent/tree/main/design/fast-agent-system",
+      "sourceUrl": "https://github.com/evalstate/fast-agent/blob/main/docs/design/fast-agent-system/SKILL.md",
+      "installUrl": "https://github.com/evalstate/fast-agent/tree/main/docs/design/fast-agent-system",
       "error": ""
     },
     {
