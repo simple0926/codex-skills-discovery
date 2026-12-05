@@ -124,6 +124,17 @@
       "error": ""
     },
     {
+      "entry": "ci-audit/SKILL.md",
+      "path": "ci-audit",
+      "name": "ci-audit",
+      "description": "",
+      "content": "",
+      "contentTruncated": false,
+      "sourceUrl": "https://github.com/garrytan/gstack/blob/main/ci-audit/SKILL.md",
+      "installUrl": "https://github.com/garrytan/gstack/tree/main/ci-audit",
+      "error": ""
+    },
+    {
       "entry": "codex/SKILL.md",
       "path": "codex",
       "name": "codex",
