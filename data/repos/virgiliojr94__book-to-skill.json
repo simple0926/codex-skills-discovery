@@ -12,6 +12,17 @@
       "sourceUrl": "https://github.com/virgiliojr94/book-to-skill/blob/master/SKILL.md",
       "installUrl": "https://github.com/virgiliojr94/book-to-skill",
       "error": ""
+    },
+    {
+      "entry": "docs/articles/fixtures/fidelity-gate/skill/SKILL.md",
+      "path": "docs/articles/fixtures/fidelity-gate/skill",
+      "name": "synthetic-net",
+      "description": "Synthetic fixture.",
+      "content": "---\nname: synthetic-net\ndescription: \"Synthetic fixture.\"\n---\n\n# Synthetic\n",
+      "contentTruncated": false,
+      "sourceUrl": "https://github.com/virgiliojr94/book-to-skill/blob/master/docs/articles/fixtures/fidelity-gate/skill/SKILL.md",
+      "installUrl": "https://github.com/virgiliojr94/book-to-skill/tree/master/docs/articles/fixtures/fidelity-gate/skill",
+      "error": ""
     }
   ]
 }

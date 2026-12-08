@@ -355,6 +355,17 @@
       "error": ""
     },
     {
+      "entry": "skills/aitoearn/SKILL.md",
+      "path": "skills/aitoearn",
+      "name": "aitoearn",
+      "description": "",
+      "content": "",
+      "contentTruncated": false,
+      "sourceUrl": "https://github.com/yikart/AiToEarn/blob/main/skills/aitoearn/SKILL.md",
+      "installUrl": "https://github.com/yikart/AiToEarn/tree/main/skills/aitoearn",
+      "error": ""
+    },
+    {
       "entry": "skills/claude-plugin-aitoearn/skills/aitoearn/SKILL.md",
       "path": "skills/claude-plugin-aitoearn/skills/aitoearn",
       "name": "aitoearn",
@@ -663,6 +674,17 @@
       "error": ""
     },
     {
+      "entry": "skills/codex-plugin-aitoearn/skills/setup/SKILL.md",
+      "path": "skills/codex-plugin-aitoearn/skills/setup",
+      "name": "setup",
+      "description": "",
+      "content": "",
+      "contentTruncated": false,
+      "sourceUrl": "https://github.com/yikart/AiToEarn/blob/main/skills/codex-plugin-aitoearn/skills/setup/SKILL.md",
+      "installUrl": "https://github.com/yikart/AiToEarn/tree/main/skills/codex-plugin-aitoearn/skills/setup",
+      "error": ""
+    },
+    {
       "entry": "skills/doubao-skill-aitoearn/SKILL.md",
       "path": "skills/doubao-skill-aitoearn",
       "name": "doubao-skill-aitoearn",
@@ -671,149 +693,6 @@
       "contentTruncated": false,
       "sourceUrl": "https://github.com/yikart/AiToEarn/blob/main/skills/doubao-skill-aitoearn/SKILL.md",
       "installUrl": "https://github.com/yikart/AiToEarn/tree/main/skills/doubao-skill-aitoearn",
-      "error": ""
-    },
-    {
-      "entry": "skills/doubao-skill-aitoearn/skills/browser-operations/SKILL.md",
-      "path": "skills/doubao-skill-aitoearn/skills/browser-operations",
-      "name": "browser-operations",
-      "description": "",
-      "content": "",
-      "contentTruncated": false,
-      "sourceUrl": "https://github.com/yikart/AiToEarn/blob/main/skills/doubao-skill-aitoearn/skills/browser-operations/SKILL.md",
-      "installUrl": "https://github.com/yikart/AiToEarn/tree/main/skills/doubao-skill-aitoearn/skills/browser-operations",
-      "error": ""
-    },
-    {
-      "entry": "skills/doubao-skill-aitoearn/skills/byted-asset-preparation/SKILL.md",
-      "path": "skills/doubao-skill-aitoearn/skills/byted-asset-preparation",
-      "name": "byted-asset-preparation",
-      "description": "",
-      "content": "",
-      "contentTruncated": false,
-      "sourceUrl": "https://github.com/yikart/AiToEarn/blob/main/skills/doubao-skill-aitoearn/skills/byted-asset-preparation/SKILL.md",
-      "installUrl": "https://github.com/yikart/AiToEarn/tree/main/skills/doubao-skill-aitoearn/skills/byted-asset-preparation",
-      "error": ""
-    },
-    {
-      "entry": "skills/doubao-skill-aitoearn/skills/byted-audio-continuity/SKILL.md",
-      "path": "skills/doubao-skill-aitoearn/skills/byted-audio-continuity",
-      "name": "byted-audio-continuity",
-      "description": "",
-      "content": "",
-      "contentTruncated": false,
-      "sourceUrl": "https://github.com/yikart/AiToEarn/blob/main/skills/doubao-skill-aitoearn/skills/byted-audio-continuity/SKILL.md",
-      "installUrl": "https://github.com/yikart/AiToEarn/tree/main/skills/doubao-skill-aitoearn/skills/byted-audio-continuity",
-      "error": ""
-    },
-    {
-      "entry": "skills/doubao-skill-aitoearn/skills/byted-basic-working-principles/SKILL.md",
-      "path": "skills/doubao-skill-aitoearn/skills/byted-basic-working-principles",
-      "name": "byted-basic-working-principles",
-      "description": "",
-      "content": "",
-      "contentTruncated": false,
-      "sourceUrl": "https://github.com/yikart/AiToEarn/blob/main/skills/doubao-skill-aitoearn/skills/byted-basic-working-principles/SKILL.md",
-      "installUrl": "https://github.com/yikart/AiToEarn/tree/main/skills/doubao-skill-aitoearn/skills/byted-basic-working-principles",
-      "error": ""
-    },
-    {
-      "entry": "skills/doubao-skill-aitoearn/skills/byted-mediakit-asr/SKILL.md",
-      "path": "skills/doubao-skill-aitoearn/skills/byted-mediakit-asr",
-      "name": "byted-mediakit-asr",
-      "description": "",
-      "content": "",
-      "contentTruncated": false,
-      "sourceUrl": "https://github.com/yikart/AiToEarn/blob/main/skills/doubao-skill-aitoearn/skills/byted-mediakit-asr/SKILL.md",
-      "installUrl": "https://github.com/yikart/AiToEarn/tree/main/skills/doubao-skill-aitoearn/skills/byted-mediakit-asr",
-      "error": ""
-    },
-    {
-      "entry": "skills/doubao-skill-aitoearn/skills/byted-mediakit-audiogen/SKILL.md",
-      "path": "skills/doubao-skill-aitoearn/skills/byted-mediakit-audiogen",
-      "name": "byted-mediakit-audiogen",
-      "description": "",
-      "content": "",
-      "contentTruncated": false,
-      "sourceUrl": "https://github.com/yikart/AiToEarn/blob/main/skills/doubao-skill-aitoearn/skills/byted-mediakit-audiogen/SKILL.md",
-      "installUrl": "https://github.com/yikart/AiToEarn/tree/main/skills/doubao-skill-aitoearn/skills/byted-mediakit-audiogen",
-      "error": ""
-    },
-    {
-      "entry": "skills/doubao-skill-aitoearn/skills/byted-mediakit-cloudedit-basic/SKILL.md",
-      "path": "skills/doubao-skill-aitoearn/skills/byted-mediakit-cloudedit-basic",
-      "name": "byted-mediakit-cloudedit-basic",
-      "description": "",
-      "content": "",
-      "contentTruncated": false,
-      "sourceUrl": "https://github.com/yikart/AiToEarn/blob/main/skills/doubao-skill-aitoearn/skills/byted-mediakit-cloudedit-basic/SKILL.md",
-      "installUrl": "https://github.com/yikart/AiToEarn/tree/main/skills/doubao-skill-aitoearn/skills/byted-mediakit-cloudedit-basic",
-      "error": ""
-    },
-    {
-      "entry": "skills/doubao-skill-aitoearn/skills/byted-mediakit-cloudedit-planner/SKILL.md",
-      "path": "skills/doubao-skill-aitoearn/skills/byted-mediakit-cloudedit-planner",
-      "name": "byted-mediakit-cloudedit-planner",
-      "description": "",
-      "content": "",
-      "contentTruncated": false,
-      "sourceUrl": "https://github.com/yikart/AiToEarn/blob/main/skills/doubao-skill-aitoearn/skills/byted-mediakit-cloudedit-planner/SKILL.md",
-      "installUrl": "https://github.com/yikart/AiToEarn/tree/main/skills/doubao-skill-aitoearn/skills/byted-mediakit-cloudedit-planner",
-      "error": ""
-    },
-    {
-      "entry": "skills/doubao-skill-aitoearn/skills/byted-mediakit-media-understand/SKILL.md",
-      "path": "skills/doubao-skill-aitoearn/skills/byted-mediakit-media-understand",
-      "name": "byted-mediakit-media-understand",
-      "description": "",
-      "content": "",
-      "contentTruncated": false,
-      "sourceUrl": "https://github.com/yikart/AiToEarn/blob/main/skills/doubao-skill-aitoearn/skills/byted-mediakit-media-understand/SKILL.md",
-      "installUrl": "https://github.com/yikart/AiToEarn/tree/main/skills/doubao-skill-aitoearn/skills/byted-mediakit-media-understand",
-      "error": ""
-    },
-    {
-      "entry": "skills/doubao-skill-aitoearn/skills/channel-publish/SKILL.md",
-      "path": "skills/doubao-skill-aitoearn/skills/channel-publish",
-      "name": "channel-publish",
-      "description": "",
-      "content": "",
-      "contentTruncated": false,
-      "sourceUrl": "https://github.com/yikart/AiToEarn/blob/main/skills/doubao-skill-aitoearn/skills/channel-publish/SKILL.md",
-      "installUrl": "https://github.com/yikart/AiToEarn/tree/main/skills/doubao-skill-aitoearn/skills/channel-publish",
-      "error": ""
-    },
-    {
-      "entry": "skills/doubao-skill-aitoearn/skills/image-creation/SKILL.md",
-      "path": "skills/doubao-skill-aitoearn/skills/image-creation",
-      "name": "image-creation",
-      "description": "",
-      "content": "",
-      "contentTruncated": false,
-      "sourceUrl": "https://github.com/yikart/AiToEarn/blob/main/skills/doubao-skill-aitoearn/skills/image-creation/SKILL.md",
-      "installUrl": "https://github.com/yikart/AiToEarn/tree/main/skills/doubao-skill-aitoearn/skills/image-creation",
-      "error": ""
-    },
-    {
-      "entry": "skills/doubao-skill-aitoearn/skills/image-edit/SKILL.md",
-      "path": "skills/doubao-skill-aitoearn/skills/image-edit",
-      "name": "image-edit",
-      "description": "",
-      "content": "",
-      "contentTruncated": false,
-      "sourceUrl": "https://github.com/yikart/AiToEarn/blob/main/skills/doubao-skill-aitoearn/skills/image-edit/SKILL.md",
-      "installUrl": "https://github.com/yikart/AiToEarn/tree/main/skills/doubao-skill-aitoearn/skills/image-edit",
-      "error": ""
-    },
-    {
-      "entry": "skills/doubao-skill-aitoearn/skills/video-generation/SKILL.md",
-      "path": "skills/doubao-skill-aitoearn/skills/video-generation",
-      "name": "video-generation",
-      "description": "",
-      "content": "",
-      "contentTruncated": false,
-      "sourceUrl": "https://github.com/yikart/AiToEarn/blob/main/skills/doubao-skill-aitoearn/skills/video-generation/SKILL.md",
-      "installUrl": "https://github.com/yikart/AiToEarn/tree/main/skills/doubao-skill-aitoearn/skills/video-generation",
       "error": ""
     },
     {
@@ -968,138 +847,6 @@
       "contentTruncated": false,
       "sourceUrl": "https://github.com/yikart/AiToEarn/blob/main/skills/dsh-plugin-aitoearn/skills/aitoearn/references/video-generation/SKILL.md",
       "installUrl": "https://github.com/yikart/AiToEarn/tree/main/skills/dsh-plugin-aitoearn/skills/aitoearn/references/video-generation",
-      "error": ""
-    },
-    {
-      "entry": "skills/kimi-plugin-aitoearn/skills/aitoearn-growth/SKILL.md",
-      "path": "skills/kimi-plugin-aitoearn/skills/aitoearn-growth",
-      "name": "aitoearn-growth",
-      "description": "",
-      "content": "",
-      "contentTruncated": false,
-      "sourceUrl": "https://github.com/yikart/AiToEarn/blob/main/skills/kimi-plugin-aitoearn/skills/aitoearn-growth/SKILL.md",
-      "installUrl": "https://github.com/yikart/AiToEarn/tree/main/skills/kimi-plugin-aitoearn/skills/aitoearn-growth",
-      "error": ""
-    },
-    {
-      "entry": "skills/kimi-plugin-aitoearn/skills/aitoearn-growth/references/browser-operations/SKILL.md",
-      "path": "skills/kimi-plugin-aitoearn/skills/aitoearn-growth/references/browser-operations",
-      "name": "browser-operations",
-      "description": "",
-      "content": "",
-      "contentTruncated": false,
-      "sourceUrl": "https://github.com/yikart/AiToEarn/blob/main/skills/kimi-plugin-aitoearn/skills/aitoearn-growth/references/browser-operations/SKILL.md",
-      "installUrl": "https://github.com/yikart/AiToEarn/tree/main/skills/kimi-plugin-aitoearn/skills/aitoearn-growth/references/browser-operations",
-      "error": ""
-    },
-    {
-      "entry": "skills/kimi-plugin-aitoearn/skills/aitoearn-growth/references/byted-asset-preparation/SKILL.md",
-      "path": "skills/kimi-plugin-aitoearn/skills/aitoearn-growth/references/byted-asset-preparation",
-      "name": "byted-asset-preparation",
-      "description": "",
-      "content": "",
-      "contentTruncated": false,
-      "sourceUrl": "https://github.com/yikart/AiToEarn/blob/main/skills/kimi-plugin-aitoearn/skills/aitoearn-growth/references/byted-asset-preparation/SKILL.md",
-      "installUrl": "https://github.com/yikart/AiToEarn/tree/main/skills/kimi-plugin-aitoearn/skills/aitoearn-growth/references/byted-asset-preparation",
-      "error": ""
-    },
-    {
-      "entry": "skills/kimi-plugin-aitoearn/skills/aitoearn-growth/references/byted-audio-continuity/SKILL.md",
-      "path": "skills/kimi-plugin-aitoearn/skills/aitoearn-growth/references/byted-audio-continuity",
-      "name": "byted-audio-continuity",
-      "description": "",
-      "content": "",
-      "contentTruncated": false,
-      "sourceUrl": "https://github.com/yikart/AiToEarn/blob/main/skills/kimi-plugin-aitoearn/skills/aitoearn-growth/references/byted-audio-continuity/SKILL.md",
-      "installUrl": "https://github.com/yikart/AiToEarn/tree/main/skills/kimi-plugin-aitoearn/skills/aitoearn-growth/references/byted-audio-continuity",
-      "error": ""
-    },
-    {
-      "entry": "skills/kimi-plugin-aitoearn/skills/aitoearn-growth/references/byted-basic-working-principles/SKILL.md",
-      "path": "skills/kimi-plugin-aitoearn/skills/aitoearn-growth/references/byted-basic-working-principles",
-      "name": "byted-basic-working-principles",
-      "description": "",
-      "content": "",
-      "contentTruncated": false,
-      "sourceUrl": "https://github.com/yikart/AiToEarn/blob/main/skills/kimi-plugin-aitoearn/skills/aitoearn-growth/references/byted-basic-working-principles/SKILL.md",
-      "installUrl": "https://github.com/yikart/AiToEarn/tree/main/skills/kimi-plugin-aitoearn/skills/aitoearn-growth/references/byted-basic-working-principles",
-      "error": ""
-    },
-    {
-      "entry": "skills/kimi-plugin-aitoearn/skills/aitoearn-growth/references/byted-mediakit-asr/SKILL.md",
-      "path": "skills/kimi-plugin-aitoearn/skills/aitoearn-growth/references/byted-mediakit-asr",
-      "name": "byted-mediakit-asr",
-      "description": "",
-      "content": "",
-      "contentTruncated": false,
-      "sourceUrl": "https://github.com/yikart/AiToEarn/blob/main/skills/kimi-plugin-aitoearn/skills/aitoearn-growth/references/byted-mediakit-asr/SKILL.md",
-      "installUrl": "https://github.com/yikart/AiToEarn/tree/main/skills/kimi-plugin-aitoearn/skills/aitoearn-growth/references/byted-mediakit-asr",
-      "error": ""
-    },
-    {
-      "entry": "skills/kimi-plugin-aitoearn/skills/aitoearn-growth/references/byted-mediakit-audiogen/SKILL.md",
-      "path": "skills/kimi-plugin-aitoearn/skills/aitoearn-growth/references/byted-mediakit-audiogen",
-      "name": "byted-mediakit-audiogen",
-      "description": "",
-      "content": "",
-      "contentTruncated": false,
-      "sourceUrl": "https://github.com/yikart/AiToEarn/blob/main/skills/kimi-plugin-aitoearn/skills/aitoearn-growth/references/byted-mediakit-audiogen/SKILL.md",
-      "installUrl": "https://github.com/yikart/AiToEarn/tree/main/skills/kimi-plugin-aitoearn/skills/aitoearn-growth/references/byted-mediakit-audiogen",
-      "error": ""
-    },
-    {
-      "entry": "skills/kimi-plugin-aitoearn/skills/aitoearn-growth/references/byted-mediakit-cloudedit-basic/SKILL.md",
-      "path": "skills/kimi-plugin-aitoearn/skills/aitoearn-growth/references/byted-mediakit-cloudedit-basic",
-      "name": "byted-mediakit-cloudedit-basic",
-      "description": "",
-      "content": "",
-      "contentTruncated": false,
-      "sourceUrl": "https://github.com/yikart/AiToEarn/blob/main/skills/kimi-plugin-aitoearn/skills/aitoearn-growth/references/byted-mediakit-cloudedit-basic/SKILL.md",
-      "installUrl": "https://github.com/yikart/AiToEarn/tree/main/skills/kimi-plugin-aitoearn/skills/aitoearn-growth/references/byted-mediakit-cloudedit-basic",
-      "error": ""
-    },
-    {
-      "entry": "skills/kimi-plugin-aitoearn/skills/aitoearn-growth/references/byted-mediakit-cloudedit-planner/SKILL.md",
-      "path": "skills/kimi-plugin-aitoearn/skills/aitoearn-growth/references/byted-mediakit-cloudedit-planner",
-      "name": "byted-mediakit-cloudedit-planner",
-      "description": "",
-      "content": "",
-      "contentTruncated": false,
-      "sourceUrl": "https://github.com/yikart/AiToEarn/blob/main/skills/kimi-plugin-aitoearn/skills/aitoearn-growth/references/byted-mediakit-cloudedit-planner/SKILL.md",
-      "installUrl": "https://github.com/yikart/AiToEarn/tree/main/skills/kimi-plugin-aitoearn/skills/aitoearn-growth/references/byted-mediakit-cloudedit-planner",
-      "error": ""
-    },
-    {
-      "entry": "skills/kimi-plugin-aitoearn/skills/aitoearn-growth/references/byted-mediakit-media-understand/SKILL.md",
-      "path": "skills/kimi-plugin-aitoearn/skills/aitoearn-growth/references/byted-mediakit-media-understand",
-      "name": "byted-mediakit-media-understand",
-      "description": "",
-      "content": "",
-      "contentTruncated": false,
-      "sourceUrl": "https://github.com/yikart/AiToEarn/blob/main/skills/kimi-plugin-aitoearn/skills/aitoearn-growth/references/byted-mediakit-media-understand/SKILL.md",
-      "installUrl": "https://github.com/yikart/AiToEarn/tree/main/skills/kimi-plugin-aitoearn/skills/aitoearn-growth/references/byted-mediakit-media-understand",
-      "error": ""
-    },
-    {
-      "entry": "skills/kimi-plugin-aitoearn/skills/aitoearn-growth/references/channel-publish/SKILL.md",
-      "path": "skills/kimi-plugin-aitoearn/skills/aitoearn-growth/references/channel-publish",
-      "name": "channel-publish",
-      "description": "",
-      "content": "",
-      "contentTruncated": false,
-      "sourceUrl": "https://github.com/yikart/AiToEarn/blob/main/skills/kimi-plugin-aitoearn/skills/aitoearn-growth/references/channel-publish/SKILL.md",
-      "installUrl": "https://github.com/yikart/AiToEarn/tree/main/skills/kimi-plugin-aitoearn/skills/aitoearn-growth/references/channel-publish",
-      "error": ""
-    },
-    {
-      "entry": "skills/kimi-plugin-aitoearn/skills/aitoearn-growth/references/image-creation/SKILL.md",
-      "path": "skills/kimi-plugin-aitoearn/skills/aitoearn-growth/references/image-creation",
-      "name": "image-creation",
-      "description": "",
-      "content": "",
-      "contentTruncated": false,
-      "sourceUrl": "https://github.com/yikart/AiToEarn/blob/main/skills/kimi-plugin-aitoearn/skills/aitoearn-growth/references/image-creation/SKILL.md",
-      "installUrl": "https://github.com/yikart/AiToEarn/tree/main/skills/kimi-plugin-aitoearn/skills/aitoearn-growth/references/image-creation",
       "error": ""
     }
   ]
