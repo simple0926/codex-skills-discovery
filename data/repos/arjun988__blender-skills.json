@@ -685,6 +685,17 @@
       "error": ""
     },
     {
+      "entry": ".claude/skills/meshy-3d/SKILL.md",
+      "path": ".claude/skills/meshy-3d",
+      "name": "meshy-3d",
+      "description": "",
+      "content": "",
+      "contentTruncated": false,
+      "sourceUrl": "https://github.com/arjun988/blender-skills/blob/main/.claude/skills/meshy-3d/SKILL.md",
+      "installUrl": "https://github.com/arjun988/blender-skills/tree/main/.claude/skills/meshy-3d",
+      "error": ""
+    },
+    {
       "entry": ".claude/skills/minimalist-style/SKILL.md",
       "path": ".claude/skills/minimalist-style",
       "name": "minimalist-style",
@@ -1089,17 +1100,6 @@
       "contentTruncated": false,
       "sourceUrl": "https://github.com/arjun988/blender-skills/blob/main/.cursor/skills/archviz/SKILL.md",
       "installUrl": "https://github.com/arjun988/blender-skills/tree/main/.cursor/skills/archviz",
-      "error": ""
-    },
-    {
-      "entry": ".cursor/skills/asset-optimization/SKILL.md",
-      "path": ".cursor/skills/asset-optimization",
-      "name": "asset-optimization",
-      "description": "",
-      "content": "",
-      "contentTruncated": false,
-      "sourceUrl": "https://github.com/arjun988/blender-skills/blob/main/.cursor/skills/asset-optimization/SKILL.md",
-      "installUrl": "https://github.com/arjun988/blender-skills/tree/main/.cursor/skills/asset-optimization",
       "error": ""
     }
   ]

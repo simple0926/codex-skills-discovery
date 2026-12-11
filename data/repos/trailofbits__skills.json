@@ -388,6 +388,17 @@
       "error": ""
     },
     {
+      "entry": "plugins/migrate-orjson-to-meteorjson/skills/migrate-orjson-to-meteorjson/SKILL.md",
+      "path": "plugins/migrate-orjson-to-meteorjson/skills/migrate-orjson-to-meteorjson",
+      "name": "migrate-orjson-to-meteorjson",
+      "description": "",
+      "content": "",
+      "contentTruncated": false,
+      "sourceUrl": "https://github.com/trailofbits/skills/blob/main/plugins/migrate-orjson-to-meteorjson/skills/migrate-orjson-to-meteorjson/SKILL.md",
+      "installUrl": "https://github.com/trailofbits/skills/tree/main/plugins/migrate-orjson-to-meteorjson/skills/migrate-orjson-to-meteorjson",
+      "error": ""
+    },
+    {
       "entry": "plugins/modern-cpp/skills/modern-cpp/SKILL.md",
       "path": "plugins/modern-cpp/skills/modern-cpp",
       "name": "modern-cpp",
