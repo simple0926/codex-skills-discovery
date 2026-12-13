@@ -278,6 +278,17 @@
       "error": ""
     },
     {
+      "entry": ".agents/skills/paperclip-model-records-interview/SKILL.md",
+      "path": ".agents/skills/paperclip-model-records-interview",
+      "name": "paperclip-model-records-interview",
+      "description": "",
+      "content": "",
+      "contentTruncated": false,
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/paperclip-model-records-interview/SKILL.md",
+      "installUrl": "https://github.com/paperclipai/paperclip/tree/master/.agents/skills/paperclip-model-records-interview",
+      "error": ""
+    },
+    {
       "entry": ".agents/skills/paperclip-page/SKILL.md",
       "path": ".agents/skills/paperclip-page",
       "name": "paperclip-page",
@@ -286,6 +297,17 @@
       "contentTruncated": false,
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/paperclip-page/SKILL.md",
       "installUrl": "https://github.com/paperclipai/paperclip/tree/master/.agents/skills/paperclip-page",
+      "error": ""
+    },
+    {
+      "entry": ".agents/skills/paperclip-records/SKILL.md",
+      "path": ".agents/skills/paperclip-records",
+      "name": "paperclip-records",
+      "description": "",
+      "content": "",
+      "contentTruncated": false,
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/paperclip-records/SKILL.md",
+      "installUrl": "https://github.com/paperclipai/paperclip/tree/master/.agents/skills/paperclip-records",
       "error": ""
     },
     {
