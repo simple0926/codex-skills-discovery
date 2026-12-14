@@ -685,17 +685,6 @@
       "error": ""
     },
     {
-      "entry": "skills/fingerprint/SKILL.md",
-      "path": "skills/fingerprint",
-      "name": "fingerprint",
-      "description": "",
-      "content": "",
-      "contentTruncated": false,
-      "sourceUrl": "https://github.com/shinyobjectz/raea/blob/main/skills/fingerprint/SKILL.md",
-      "installUrl": "https://github.com/shinyobjectz/raea/tree/main/skills/fingerprint",
-      "error": ""
-    },
-    {
       "entry": "skills/raea/SKILL.md",
       "path": "skills/raea",
       "name": "raea",
