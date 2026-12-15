@@ -223,6 +223,17 @@
       "error": ""
     },
     {
+      "entry": "skills/community/agent-wrapped/SKILL.md",
+      "path": "skills/community/agent-wrapped",
+      "name": "agent-wrapped",
+      "description": "",
+      "content": "",
+      "contentTruncated": false,
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/community/agent-wrapped/SKILL.md",
+      "installUrl": "https://github.com/heygen-com/hyperframes/tree/main/skills/community/agent-wrapped",
+      "error": ""
+    },
+    {
       "entry": "skills/figma/SKILL.md",
       "path": "skills/figma",
       "name": "figma",
