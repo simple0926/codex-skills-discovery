@@ -905,6 +905,17 @@
       "error": ""
     },
     {
+      "entry": "skills/chromium-tab-visibility/SKILL.md",
+      "path": "skills/chromium-tab-visibility",
+      "name": "chromium-tab-visibility",
+      "description": "",
+      "content": "",
+      "contentTruncated": false,
+      "sourceUrl": "https://github.com/github/awesome-copilot/blob/main/skills/chromium-tab-visibility/SKILL.md",
+      "installUrl": "https://github.com/github/awesome-copilot/tree/main/skills/chromium-tab-visibility",
+      "error": ""
+    },
+    {
       "entry": "skills/cli-mastery/SKILL.md",
       "path": "skills/cli-mastery",
       "name": "cli-mastery",
@@ -1089,17 +1100,6 @@
       "contentTruncated": false,
       "sourceUrl": "https://github.com/github/awesome-copilot/blob/main/skills/convert-pdf-to-md/SKILL.md",
       "installUrl": "https://github.com/github/awesome-copilot/tree/main/skills/convert-pdf-to-md",
-      "error": ""
-    },
-    {
-      "entry": "skills/convert-plaintext-to-md/SKILL.md",
-      "path": "skills/convert-plaintext-to-md",
-      "name": "convert-plaintext-to-md",
-      "description": "",
-      "content": "",
-      "contentTruncated": false,
-      "sourceUrl": "https://github.com/github/awesome-copilot/blob/main/skills/convert-plaintext-to-md/SKILL.md",
-      "installUrl": "https://github.com/github/awesome-copilot/tree/main/skills/convert-plaintext-to-md",
       "error": ""
     }
   ]

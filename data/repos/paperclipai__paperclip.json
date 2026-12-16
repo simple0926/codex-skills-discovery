@@ -245,6 +245,17 @@
       "error": ""
     },
     {
+      "entry": ".agents/skills/paperclip-build-responsibility-interview/SKILL.md",
+      "path": ".agents/skills/paperclip-build-responsibility-interview",
+      "name": "paperclip-build-responsibility-interview",
+      "description": "",
+      "content": "",
+      "contentTruncated": false,
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/paperclip-build-responsibility-interview/SKILL.md",
+      "installUrl": "https://github.com/paperclipai/paperclip/tree/master/.agents/skills/paperclip-build-responsibility-interview",
+      "error": ""
+    },
+    {
       "entry": ".agents/skills/paperclip-create-plugin/SKILL.md",
       "path": ".agents/skills/paperclip-create-plugin",
       "name": "paperclip-create-plugin",
@@ -308,6 +319,17 @@
       "contentTruncated": false,
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/paperclip-records/SKILL.md",
       "installUrl": "https://github.com/paperclipai/paperclip/tree/master/.agents/skills/paperclip-records",
+      "error": ""
+    },
+    {
+      "entry": ".agents/skills/paperclip-workflow-coordination/SKILL.md",
+      "path": ".agents/skills/paperclip-workflow-coordination",
+      "name": "paperclip-workflow-coordination",
+      "description": "",
+      "content": "",
+      "contentTruncated": false,
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/paperclip-workflow-coordination/SKILL.md",
+      "installUrl": "https://github.com/paperclipai/paperclip/tree/master/.agents/skills/paperclip-workflow-coordination",
       "error": ""
     },
     {
@@ -913,6 +935,17 @@
       "contentTruncated": false,
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip-lite/SKILL.md",
       "installUrl": "https://github.com/paperclipai/paperclip/tree/master/skills/paperclip-lite",
+      "error": ""
+    },
+    {
+      "entry": "skills/paperclip-proactive-automation/SKILL.md",
+      "path": "skills/paperclip-proactive-automation",
+      "name": "paperclip-proactive-automation",
+      "description": "",
+      "content": "",
+      "contentTruncated": false,
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip-proactive-automation/SKILL.md",
+      "installUrl": "https://github.com/paperclipai/paperclip/tree/master/skills/paperclip-proactive-automation",
       "error": ""
     },
     {

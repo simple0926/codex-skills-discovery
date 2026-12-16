@@ -839,6 +839,17 @@
       "error": ""
     },
     {
+      "entry": "plugins/dotnet-test-migration/skills/migrate-runsettings-to-testconfig/SKILL.md",
+      "path": "plugins/dotnet-test-migration/skills/migrate-runsettings-to-testconfig",
+      "name": "migrate-runsettings-to-testconfig",
+      "description": "",
+      "content": "",
+      "contentTruncated": false,
+      "sourceUrl": "https://github.com/dotnet/skills/blob/main/plugins/dotnet-test-migration/skills/migrate-runsettings-to-testconfig/SKILL.md",
+      "installUrl": "https://github.com/dotnet/skills/tree/main/plugins/dotnet-test-migration/skills/migrate-runsettings-to-testconfig",
+      "error": ""
+    },
+    {
       "entry": "plugins/dotnet-test-migration/skills/migrate-vstest-to-mtp/SKILL.md",
       "path": "plugins/dotnet-test-migration/skills/migrate-vstest-to-mtp",
       "name": "migrate-vstest-to-mtp",
