@@ -124,6 +124,17 @@
       "error": ""
     },
     {
+      "entry": "packages/melonjs/skills/melonjs-inspector/SKILL.md",
+      "path": "packages/melonjs/skills/melonjs-inspector",
+      "name": "melonjs-inspector",
+      "description": "",
+      "content": "",
+      "contentTruncated": false,
+      "sourceUrl": "https://github.com/melonjs/melonJS/blob/master/packages/melonjs/skills/melonjs-inspector/SKILL.md",
+      "installUrl": "https://github.com/melonjs/melonJS/tree/master/packages/melonjs/skills/melonjs-inspector",
+      "error": ""
+    },
+    {
       "entry": "packages/melonjs/skills/melonjs-lighting/SKILL.md",
       "path": "packages/melonjs/skills/melonjs-lighting",
       "name": "melonjs-lighting",
