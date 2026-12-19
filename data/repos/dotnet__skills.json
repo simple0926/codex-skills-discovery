@@ -267,6 +267,17 @@
       "error": ""
     },
     {
+      "entry": "plugins/dotnet-blazor/skills/syncfusion-blazor-toolkit-install/SKILL.md",
+      "path": "plugins/dotnet-blazor/skills/syncfusion-blazor-toolkit-install",
+      "name": "syncfusion-blazor-toolkit-install",
+      "description": "",
+      "content": "",
+      "contentTruncated": false,
+      "sourceUrl": "https://github.com/dotnet/skills/blob/main/plugins/dotnet-blazor/skills/syncfusion-blazor-toolkit-install/SKILL.md",
+      "installUrl": "https://github.com/dotnet/skills/tree/main/plugins/dotnet-blazor/skills/syncfusion-blazor-toolkit-install",
+      "error": ""
+    },
+    {
       "entry": "plugins/dotnet-blazor/skills/use-igniteui-blazor/SKILL.md",
       "path": "plugins/dotnet-blazor/skills/use-igniteui-blazor",
       "name": "use-igniteui-blazor",
