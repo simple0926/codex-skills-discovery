@@ -300,6 +300,17 @@
       "error": ""
     },
     {
+      "entry": "hillclimb/SKILL.md",
+      "path": "hillclimb",
+      "name": "hillclimb",
+      "description": "",
+      "content": "",
+      "contentTruncated": false,
+      "sourceUrl": "https://github.com/wondelai/skills/blob/main/hillclimb/SKILL.md",
+      "installUrl": "https://github.com/wondelai/skills/tree/main/hillclimb",
+      "error": ""
+    },
+    {
       "entry": "hooked-ux/SKILL.md",
       "path": "hooked-ux",
       "name": "hooked-ux",
@@ -773,6 +784,17 @@
       "error": ""
     },
     {
+      "entry": "plugins/metaskills/skills/hillclimb/SKILL.md",
+      "path": "plugins/metaskills/skills/hillclimb",
+      "name": "hillclimb",
+      "description": "",
+      "content": "",
+      "contentTruncated": false,
+      "sourceUrl": "https://github.com/wondelai/skills/blob/main/plugins/metaskills/skills/hillclimb/SKILL.md",
+      "installUrl": "https://github.com/wondelai/skills/tree/main/plugins/metaskills/skills/hillclimb",
+      "error": ""
+    },
+    {
       "entry": "plugins/metaskills/skills/improve-app/SKILL.md",
       "path": "plugins/metaskills/skills/improve-app",
       "name": "improve-app",
@@ -1078,28 +1100,6 @@
       "contentTruncated": false,
       "sourceUrl": "https://github.com/wondelai/skills/blob/main/plugins/systems-architecture/skills/ddia-systems/SKILL.md",
       "installUrl": "https://github.com/wondelai/skills/tree/main/plugins/systems-architecture/skills/ddia-systems",
-      "error": ""
-    },
-    {
-      "entry": "plugins/systems-architecture/skills/high-perf-browser/SKILL.md",
-      "path": "plugins/systems-architecture/skills/high-perf-browser",
-      "name": "high-perf-browser",
-      "description": "",
-      "content": "",
-      "contentTruncated": false,
-      "sourceUrl": "https://github.com/wondelai/skills/blob/main/plugins/systems-architecture/skills/high-perf-browser/SKILL.md",
-      "installUrl": "https://github.com/wondelai/skills/tree/main/plugins/systems-architecture/skills/high-perf-browser",
-      "error": ""
-    },
-    {
-      "entry": "plugins/systems-architecture/skills/release-it/SKILL.md",
-      "path": "plugins/systems-architecture/skills/release-it",
-      "name": "release-it",
-      "description": "",
-      "content": "",
-      "contentTruncated": false,
-      "sourceUrl": "https://github.com/wondelai/skills/blob/main/plugins/systems-architecture/skills/release-it/SKILL.md",
-      "installUrl": "https://github.com/wondelai/skills/tree/main/plugins/systems-architecture/skills/release-it",
       "error": ""
     }
   ]
