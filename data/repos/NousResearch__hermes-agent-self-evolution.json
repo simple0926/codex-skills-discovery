@@ -1,0 +1,17 @@
+{
+  "repo": "NousResearch/hermes-agent-self-evolution",
+  "treeTruncated": false,
+  "skills": [
+    {
+      "entry": "examples/hermes-agent-fixture/skills/testing/demo-skill/SKILL.md",
+      "path": "examples/hermes-agent-fixture/skills/testing/demo-skill",
+      "name": "demo-skill",
+      "description": "Demo skill used by hermes-agent-self-evolution smoke tests",
+      "content": "---\nname: demo-skill\ndescription: Demo skill used by hermes-agent-self-evolution smoke tests\n---\n\n# Demo Skill\n\nUse this skill when asked to review a small code or workflow change.\n\n1. Identify the main risk or quality concern.\n2. Cite the specific evidence from the request.\n3. Give one concrete next step.\n4. Keep the response concise and practical.\n",
+      "contentTruncated": false,
+      "sourceUrl": "https://github.com/NousResearch/hermes-agent-self-evolution/blob/main/examples/hermes-agent-fixture/skills/testing/demo-skill/SKILL.md",
+      "installUrl": "https://github.com/NousResearch/hermes-agent-self-evolution/tree/main/examples/hermes-agent-fixture/skills/testing/demo-skill",
+      "error": ""
+    }
+  ]
+}
