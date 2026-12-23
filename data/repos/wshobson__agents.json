@@ -278,17 +278,6 @@
       "error": ""
     },
     {
-      "entry": "plugins/brand-landingpage/skills/brand-landingpage/SKILL.md",
-      "path": "plugins/brand-landingpage/skills/brand-landingpage",
-      "name": "brand-landingpage",
-      "description": "",
-      "content": "",
-      "contentTruncated": false,
-      "sourceUrl": "https://github.com/wshobson/agents/blob/main/plugins/brand-landingpage/skills/brand-landingpage/SKILL.md",
-      "installUrl": "https://github.com/wshobson/agents/tree/main/plugins/brand-landingpage/skills/brand-landingpage",
-      "error": ""
-    },
-    {
       "entry": "plugins/business-analytics/skills/data-storytelling/SKILL.md",
       "path": "plugins/business-analytics/skills/data-storytelling",
       "name": "data-storytelling",
@@ -1100,6 +1089,17 @@
       "contentTruncated": false,
       "sourceUrl": "https://github.com/wshobson/agents/blob/main/plugins/llm-application-dev/skills/prompt-engineering-patterns/SKILL.md",
       "installUrl": "https://github.com/wshobson/agents/tree/main/plugins/llm-application-dev/skills/prompt-engineering-patterns",
+      "error": ""
+    },
+    {
+      "entry": "plugins/llm-application-dev/skills/rag-implementation/SKILL.md",
+      "path": "plugins/llm-application-dev/skills/rag-implementation",
+      "name": "rag-implementation",
+      "description": "",
+      "content": "",
+      "contentTruncated": false,
+      "sourceUrl": "https://github.com/wshobson/agents/blob/main/plugins/llm-application-dev/skills/rag-implementation/SKILL.md",
+      "installUrl": "https://github.com/wshobson/agents/tree/main/plugins/llm-application-dev/skills/rag-implementation",
       "error": ""
     }
   ]
