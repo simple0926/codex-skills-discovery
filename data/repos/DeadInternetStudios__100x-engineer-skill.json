@@ -311,14 +311,14 @@
       "error": ""
     },
     {
-      "entry": "standalone/prove-it/SKILL.md",
-      "path": "standalone/prove-it",
+      "entry": "test/standalone/prove-it/SKILL.md",
+      "path": "test/standalone/prove-it",
       "name": "prove-it",
       "description": "",
       "content": "",
       "contentTruncated": false,
-      "sourceUrl": "https://github.com/DeadInternetStudios/100x-engineer-skill/blob/main/standalone/prove-it/SKILL.md",
-      "installUrl": "https://github.com/DeadInternetStudios/100x-engineer-skill/tree/main/standalone/prove-it",
+      "sourceUrl": "https://github.com/DeadInternetStudios/100x-engineer-skill/blob/main/test/standalone/prove-it/SKILL.md",
+      "installUrl": "https://github.com/DeadInternetStudios/100x-engineer-skill/tree/main/test/standalone/prove-it",
       "error": ""
     },
     {

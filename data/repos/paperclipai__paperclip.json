@@ -872,6 +872,17 @@
       "error": ""
     },
     {
+      "entry": "skills/microsoft-teams/SKILL.md",
+      "path": "skills/microsoft-teams",
+      "name": "microsoft-teams",
+      "description": "",
+      "content": "",
+      "contentTruncated": false,
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills/microsoft-teams/SKILL.md",
+      "installUrl": "https://github.com/paperclipai/paperclip/tree/master/skills/microsoft-teams",
+      "error": ""
+    },
+    {
       "entry": "skills/paperclip-board/SKILL.md",
       "path": "skills/paperclip-board",
       "name": "paperclip-board",

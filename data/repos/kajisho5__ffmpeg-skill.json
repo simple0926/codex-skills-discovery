@@ -179,6 +179,17 @@
       "error": ""
     },
     {
+      "entry": ".claude/skills/verify/SKILL.md",
+      "path": ".claude/skills/verify",
+      "name": "verify",
+      "description": "",
+      "content": "",
+      "contentTruncated": false,
+      "sourceUrl": "https://github.com/kajisho5/ffmpeg-skill/blob/main/.claude/skills/verify/SKILL.md",
+      "installUrl": "https://github.com/kajisho5/ffmpeg-skill/tree/main/.claude/skills/verify",
+      "error": ""
+    },
+    {
       "entry": ".claude/skills/verifying-external-behavior/SKILL.md",
       "path": ".claude/skills/verifying-external-behavior",
       "name": "verifying-external-behavior",
