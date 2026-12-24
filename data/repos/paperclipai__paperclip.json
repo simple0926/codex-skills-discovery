@@ -685,28 +685,6 @@
       "error": ""
     },
     {
-      "entry": "packages/skills-catalog/catalog/bundled/paperclip-operations/status-card-query/SKILL.md",
-      "path": "packages/skills-catalog/catalog/bundled/paperclip-operations/status-card-query",
-      "name": "status-card-query",
-      "description": "",
-      "content": "",
-      "contentTruncated": false,
-      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/packages/skills-catalog/catalog/bundled/paperclip-operations/status-card-query/SKILL.md",
-      "installUrl": "https://github.com/paperclipai/paperclip/tree/master/packages/skills-catalog/catalog/bundled/paperclip-operations/status-card-query",
-      "error": ""
-    },
-    {
-      "entry": "packages/skills-catalog/catalog/bundled/paperclip-operations/summarize-status/SKILL.md",
-      "path": "packages/skills-catalog/catalog/bundled/paperclip-operations/summarize-status",
-      "name": "summarize-status",
-      "description": "",
-      "content": "",
-      "contentTruncated": false,
-      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/packages/skills-catalog/catalog/bundled/paperclip-operations/summarize-status/SKILL.md",
-      "installUrl": "https://github.com/paperclipai/paperclip/tree/master/packages/skills-catalog/catalog/bundled/paperclip-operations/summarize-status",
-      "error": ""
-    },
-    {
       "entry": "packages/skills-catalog/catalog/bundled/paperclip-operations/task-planning/SKILL.md",
       "path": "packages/skills-catalog/catalog/bundled/paperclip-operations/task-planning",
       "name": "task-planning",
