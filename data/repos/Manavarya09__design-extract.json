@@ -16,13 +16,13 @@
     {
       "entry": "website/public/gallery/cal-com/.claude/skills/designlang/SKILL.md",
       "path": "website/public/gallery/cal-com/.claude/skills/designlang",
-      "name": "designlang-tokens",
-      "description": "Use when styling UI for cal.com — references the extracted design system tokens instead of inventing colors, spacing, or typography.",
-      "content": "---\nname: designlang-tokens\ndescription: Use when styling UI for cal.com — references the extracted design system tokens instead of inventing colors, spacing, or typography.\n---\n\n# designlang tokens\nSource: https://cal.com\nExtracted by designlang v7.0.0 on 2026-06-25T08:26:30.283Z\n\n## Semantic tokens (use these)\n- color.action.primary: #0000ee\n- color.surface.default: #f4f4f4\n- color.text.body: #000000\n- radius.control: 2px\n- typography.body.fontFamily: Inter\n\n## Regions\n- content\n- testimonials\n- content\n\n## How to use\n- Prefer `semantic.*` tokens over `primitive.*`.\n- Never invent new tokens or hex values; reuse the ones above.\n- When a value is missing, pick the closest existing semantic token and flag the gap.\n- Reference tokens by their dotted path (e.g. `semantic.color.action.primary`).\n",
+      "name": "designlang",
+      "description": "",
+      "content": "",
       "contentTruncated": false,
       "sourceUrl": "https://github.com/Manavarya09/design-extract/blob/main/website/public/gallery/cal-com/.claude/skills/designlang/SKILL.md",
       "installUrl": "https://github.com/Manavarya09/design-extract/tree/main/website/public/gallery/cal-com/.claude/skills/designlang",
-      "error": ""
+      "error": "HTTP 503 for https://raw.githubusercontent.com/Manavarya09/design-extract/main/website/public/gallery/cal-com/.claude/skills/designlang/SKILL.md: \n<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html>\n  <head>\n    <title>503 Backend.max_conn reached</title>\n  </head>\n  <body>\n    <h1>Error 503 Backend.max_conn reached</h1>\n    <p>Backend.max_conn reached</p>\n    <h3>Error 54113</h3>\n    <p>Details: cache-bur-kbur8200099-BUR 1798179086 2068415372</p>\n    <hr>\n    <p>Varnish cache server</p>\n  </body>\n</html>\n"
     },
     {
       "entry": "website/public/gallery/clerk-com/.claude/skills/designlang/SKILL.md",

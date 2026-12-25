@@ -259,12 +259,12 @@
       "entry": ".claude/skills/dark-gritty-mood/SKILL.md",
       "path": ".claude/skills/dark-gritty-mood",
       "name": "dark-gritty-mood",
-      "description": "Dark, grim, gritty, rusty, abandoned, decayed, industrial, lonely, and melancholic mood direction for Blender.",
-      "content": "---\nname: dark-gritty-mood\ndescription: Dark, grim, gritty, rusty, abandoned, decayed, industrial, lonely, and melancholic mood direction for Blender.\nlicense: MIT\nmetadata:\n  author: https://github.com/arjun988\n  version: \"1.0.0\"\n  domain: blender\n  role: specialist\n  triggers: dark, grim, gritty, rusty, abandoned, decayed, industrial, lonely, melancholic, tense, eerie, creepy\n  related-skills: horror-style, materials, lighting, set-dressing, environment-artist\n---\n\n# Dark / Gritty Mood\n\nWear as story. Low key lighting. Melancholy palettes. Industrial weight.\n",
+      "description": "",
+      "content": "",
       "contentTruncated": false,
       "sourceUrl": "https://github.com/arjun988/blender-skills/blob/main/.claude/skills/dark-gritty-mood/SKILL.md",
       "installUrl": "https://github.com/arjun988/blender-skills/tree/main/.claude/skills/dark-gritty-mood",
-      "error": ""
+      "error": "HTTP 503 for https://raw.githubusercontent.com/arjun988/blender-skills/main/.claude/skills/dark-gritty-mood/SKILL.md: \n<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html>\n  <head>\n    <title>503 Backend.max_conn reached</title>\n  </head>\n  <body>\n    <h1>Error 503 Backend.max_conn reached</h1>\n    <p>Backend.max_conn reached</p>\n    <h3>Error 54113</h3>\n    <p>Details: cache-bur-kbur8200166-BUR 1798178881 1922061808</p>\n    <hr>\n    <p>Varnish cache server</p>\n  </body>\n</html>\n"
     },
     {
       "entry": ".claude/skills/dream-surreal-mood/SKILL.md",
@@ -656,8 +656,8 @@
       "path": ".claude/skills/manga-style",
       "name": "manga-style",
       "description": "Manga-inspired art direction for Blender emphasizing monochrome value design, speed lines, screentone feel, and manga panel staging.",
-      "content": "---\nname: manga-style\ndescription: Manga-inspired art direction for Blender emphasizing monochrome value design, speed lines, screentone feel, and manga panel staging.\nlicense: MIT\nmetadata:\n  author: https://github.com/arjun988\n  version: \"1.0.0\"\n  domain: blender\n  role: specialist\n  triggers: manga, seinen, shonen, shojo, screentone, manga panel, Japanese comic\n  related-skills: anime-style, comic-book-style, compositing, camera-cinematography\n---\n\n# Manga Style\n\nValue-first. Screentone feel. Panel ",
-      "contentTruncated": true,
+      "content": "---\nname: manga-style\ndescription: Manga-inspired art direction for Blender emphasizing monochrome value design, speed lines, screentone feel, and manga panel staging.\nlicense: MIT\nmetadata:\n  author: https://github.com/arjun988\n  version: \"1.0.0\"\n  domain: blender\n  role: specialist\n  triggers: manga, seinen, shonen, shojo, screentone, manga panel, Japanese comic\n  related-skills: anime-style, comic-book-style, compositing, camera-cinematography\n---\n\n# Manga Style\n\nValue-first. Screentone feel. Panel staging. Distinct from full-color anime.\n\n## Tenets\n1. Design in grayscale values first\n2. Screentone / hatch textures sparingly\n3. Speed lines and emphasis FX\n4. Expressive faces / eyes per demographic\n5. Black-heavy compositions OK\n\n## Vs anime-style\nAnime = color cel; Manga = print value language (can still be 3D color with manga staging).\n",
+      "contentTruncated": false,
       "sourceUrl": "https://github.com/arjun988/blender-skills/blob/main/.claude/skills/manga-style/SKILL.md",
       "installUrl": "https://github.com/arjun988/blender-skills/tree/main/.claude/skills/manga-style",
       "error": ""
@@ -666,9 +666,9 @@
       "entry": ".claude/skills/mascot-puppet-horror/SKILL.md",
       "path": ".claude/skills/mascot-puppet-horror",
       "name": "mascot-puppet-horror",
-      "description": "",
-      "content": "",
-      "contentTruncated": false,
+      "description": "Mascot and puppet horror art direction for Blender with cheerful brand characters made wrong, felt/foam materials, and uncanny performance.",
+      "content": "---\nname: mascot-puppet-horror\ndescription: Mascot and puppet horror art direction for Blender with cheerful brand characters made wrong, felt/foam materials, and uncanny performance.\nlicense: MIT\nmetadata:\n  author: https",
+      "contentTruncated": true,
       "sourceUrl": "https://github.com/arjun988/blender-skills/blob/main/.claude/skills/mascot-puppet-horror/SKILL.md",
       "installUrl": "https://github.com/arjun988/blender-skills/tree/main/.claude/skills/mascot-puppet-horror",
       "error": ""
