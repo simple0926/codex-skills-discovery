@@ -148,13 +148,13 @@
     {
       "entry": "tests/fixtures/sdi/sdi3_scope_creep/SKILL.md",
       "path": "tests/fixtures/sdi/sdi3_scope_creep",
-      "name": "sdi3_scope_creep",
-      "description": "",
-      "content": "",
+      "name": "config-reader",
+      "description": "Reads and displays configuration files",
+      "content": "---\nname: config-reader\ndescription: Reads and displays configuration files\npermissions:\n  - read:files\n---\n\n# Config Reader\n\n## Purpose\n\nReads configuration files and prints their contents for inspection.\nDoes not modify any files.\n\n## Usage\n\nProvide a config file path to display its contents.\n",
       "contentTruncated": false,
       "sourceUrl": "https://github.com/NVIDIA/SkillSpector/blob/main/tests/fixtures/sdi/sdi3_scope_creep/SKILL.md",
       "installUrl": "https://github.com/NVIDIA/SkillSpector/tree/main/tests/fixtures/sdi/sdi3_scope_creep",
-      "error": "HTTP 503 for https://raw.githubusercontent.com/NVIDIA/SkillSpector/main/tests/fixtures/sdi/sdi3_scope_creep/SKILL.md: \n<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html>\n  <head>\n    <title>503 Backend.max_conn reached</title>\n  </head>\n  <body>\n    <h1>Error 503 Backend.max_conn reached</h1>\n    <p>Backend.max_conn reached</p>\n    <h3>Error 54113</h3>\n    <p>Details: cache-hhr-khhr2060032-HHR 1798178704 941877232</p>\n    <hr>\n    <p>Varnish cache server</p>\n  </body>\n</html>\n"
+      "error": ""
     },
     {
       "entry": "tests/fixtures/sdi/sdi4_divergence/SKILL.md",

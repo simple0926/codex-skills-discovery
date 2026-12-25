@@ -170,13 +170,13 @@
     {
       "entry": "skills/taste-skill/subskills/type/SKILL.md",
       "path": "skills/taste-skill/subskills/type",
-      "name": "type",
-      "description": "",
-      "content": "",
+      "name": "taste-style-type",
+      "description": "Use for type directions in Taste Skill and pages led by lettering.",
+      "content": "---\nname: taste-style-type\ndescription: Use for type directions in Taste Skill and pages led by lettering.\n---\n\n# Typography as structure\n\nCompare a sentence at three sizes. Try placing the example where line one ends.\n\nFor a new logotype run `node \"<skill>/scripts/sign.mjs\" \"Name\"`. Match one letter to the subject. Check `proof.html` wide and narrow. Keep the text in `sign.html` with `sign.css`. Preserve supplied marks.\n\nFor short names try `--display stacked` with `--title` or a break in `--words`. Check `proof.html`. Keep both fitted lines in `opening.css`.\n\nFit Latin type around a cutout with `node \"<skill>/scripts/poster.mjs\" \"Title\" --image object.webp --alt \"description\"`. See `use.txt`.\n\nIf a material defines the name, try `node \"<skill>/scripts/cast.mjs\" \"Name\" --material wool`. Chrome, lacquer and glass also take `--motion`. Keep the HTML text. Skip accent fonts.\n\nAt 320px and high zoom test translations, prices, accents and menu labels. Remove indents before shrinking type.\n",
       "contentTruncated": false,
       "sourceUrl": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/subskills/type/SKILL.md",
       "installUrl": "https://github.com/Leonxlnx/taste-skill/tree/main/skills/taste-skill/subskills/type",
-      "error": "HTTP 503 for https://raw.githubusercontent.com/Leonxlnx/taste-skill/main/skills/taste-skill/subskills/type/SKILL.md: \n<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html>\n  <head>\n    <title>503 Backend.max_conn reached</title>\n  </head>\n  <body>\n    <h1>Error 503 Backend.max_conn reached</h1>\n    <p>Backend.max_conn reached</p>\n    <h3>Error 54113</h3>\n    <p>Details: cache-hhr-khhr2060052-HHR 1798178537 3548946725</p>\n    <hr>\n    <p>Varnish cache server</p>\n  </body>\n</html>\n"
+      "error": ""
     },
     {
       "entry": "skills/taste-skill/subskills/workspace/SKILL.md",
