@@ -652,6 +652,83 @@
       "error": ""
     },
     {
+      "entry": "skills/dcc/photoshop/scenario-photoshop-compositing/SKILL.md",
+      "path": "skills/dcc/photoshop/scenario-photoshop-compositing",
+      "name": "scenario-photoshop-compositing",
+      "description": "",
+      "content": "",
+      "contentTruncated": false,
+      "sourceUrl": "https://github.com/scenario-labs/skills/blob/main/skills/dcc/photoshop/scenario-photoshop-compositing/SKILL.md",
+      "installUrl": "https://github.com/scenario-labs/skills/tree/main/skills/dcc/photoshop/scenario-photoshop-compositing",
+      "error": ""
+    },
+    {
+      "entry": "skills/dcc/photoshop/scenario-photoshop-expert/SKILL.md",
+      "path": "skills/dcc/photoshop/scenario-photoshop-expert",
+      "name": "scenario-photoshop-expert",
+      "description": "",
+      "content": "",
+      "contentTruncated": false,
+      "sourceUrl": "https://github.com/scenario-labs/skills/blob/main/skills/dcc/photoshop/scenario-photoshop-expert/SKILL.md",
+      "installUrl": "https://github.com/scenario-labs/skills/tree/main/skills/dcc/photoshop/scenario-photoshop-expert",
+      "error": ""
+    },
+    {
+      "entry": "skills/dcc/photoshop/scenario-photoshop-game-art/SKILL.md",
+      "path": "skills/dcc/photoshop/scenario-photoshop-game-art",
+      "name": "scenario-photoshop-game-art",
+      "description": "",
+      "content": "",
+      "contentTruncated": false,
+      "sourceUrl": "https://github.com/scenario-labs/skills/blob/main/skills/dcc/photoshop/scenario-photoshop-game-art/SKILL.md",
+      "installUrl": "https://github.com/scenario-labs/skills/tree/main/skills/dcc/photoshop/scenario-photoshop-game-art",
+      "error": ""
+    },
+    {
+      "entry": "skills/dcc/photoshop/scenario-photoshop-generative-edit/SKILL.md",
+      "path": "skills/dcc/photoshop/scenario-photoshop-generative-edit",
+      "name": "scenario-photoshop-generative-edit",
+      "description": "",
+      "content": "",
+      "contentTruncated": false,
+      "sourceUrl": "https://github.com/scenario-labs/skills/blob/main/skills/dcc/photoshop/scenario-photoshop-generative-edit/SKILL.md",
+      "installUrl": "https://github.com/scenario-labs/skills/tree/main/skills/dcc/photoshop/scenario-photoshop-generative-edit",
+      "error": ""
+    },
+    {
+      "entry": "skills/dcc/photoshop/scenario-photoshop-key-art/SKILL.md",
+      "path": "skills/dcc/photoshop/scenario-photoshop-key-art",
+      "name": "scenario-photoshop-key-art",
+      "description": "",
+      "content": "",
+      "contentTruncated": false,
+      "sourceUrl": "https://github.com/scenario-labs/skills/blob/main/skills/dcc/photoshop/scenario-photoshop-key-art/SKILL.md",
+      "installUrl": "https://github.com/scenario-labs/skills/tree/main/skills/dcc/photoshop/scenario-photoshop-key-art",
+      "error": ""
+    },
+    {
+      "entry": "skills/dcc/photoshop/scenario-photoshop-mockups/SKILL.md",
+      "path": "skills/dcc/photoshop/scenario-photoshop-mockups",
+      "name": "scenario-photoshop-mockups",
+      "description": "",
+      "content": "",
+      "contentTruncated": false,
+      "sourceUrl": "https://github.com/scenario-labs/skills/blob/main/skills/dcc/photoshop/scenario-photoshop-mockups/SKILL.md",
+      "installUrl": "https://github.com/scenario-labs/skills/tree/main/skills/dcc/photoshop/scenario-photoshop-mockups",
+      "error": ""
+    },
+    {
+      "entry": "skills/dcc/photoshop/scenario-photoshop-upscale-restore/SKILL.md",
+      "path": "skills/dcc/photoshop/scenario-photoshop-upscale-restore",
+      "name": "scenario-photoshop-upscale-restore",
+      "description": "",
+      "content": "",
+      "contentTruncated": false,
+      "sourceUrl": "https://github.com/scenario-labs/skills/blob/main/skills/dcc/photoshop/scenario-photoshop-upscale-restore/SKILL.md",
+      "installUrl": "https://github.com/scenario-labs/skills/tree/main/skills/dcc/photoshop/scenario-photoshop-upscale-restore",
+      "error": ""
+    },
+    {
       "entry": "skills/dcc/zbrush/scenario-zbrush-automation/SKILL.md",
       "path": "skills/dcc/zbrush/scenario-zbrush-automation",
       "name": "scenario-zbrush-automation",
@@ -1023,83 +1100,6 @@
       "contentTruncated": false,
       "sourceUrl": "https://github.com/scenario-labs/skills/blob/main/skills/game-engines/roblox/scenario-roblox-performance/SKILL.md",
       "installUrl": "https://github.com/scenario-labs/skills/tree/main/skills/game-engines/roblox/scenario-roblox-performance",
-      "error": ""
-    },
-    {
-      "entry": "skills/game-engines/roblox/scenario-roblox-tooling/SKILL.md",
-      "path": "skills/game-engines/roblox/scenario-roblox-tooling",
-      "name": "scenario-roblox-tooling",
-      "description": "",
-      "content": "",
-      "contentTruncated": false,
-      "sourceUrl": "https://github.com/scenario-labs/skills/blob/main/skills/game-engines/roblox/scenario-roblox-tooling/SKILL.md",
-      "installUrl": "https://github.com/scenario-labs/skills/tree/main/skills/game-engines/roblox/scenario-roblox-tooling",
-      "error": ""
-    },
-    {
-      "entry": "skills/game-engines/roblox/scenario-roblox-ui/SKILL.md",
-      "path": "skills/game-engines/roblox/scenario-roblox-ui",
-      "name": "scenario-roblox-ui",
-      "description": "",
-      "content": "",
-      "contentTruncated": false,
-      "sourceUrl": "https://github.com/scenario-labs/skills/blob/main/skills/game-engines/roblox/scenario-roblox-ui/SKILL.md",
-      "installUrl": "https://github.com/scenario-labs/skills/tree/main/skills/game-engines/roblox/scenario-roblox-ui",
-      "error": ""
-    },
-    {
-      "entry": "skills/game-engines/roblox/scenario-roblox-vfx-audio/SKILL.md",
-      "path": "skills/game-engines/roblox/scenario-roblox-vfx-audio",
-      "name": "scenario-roblox-vfx-audio",
-      "description": "",
-      "content": "",
-      "contentTruncated": false,
-      "sourceUrl": "https://github.com/scenario-labs/skills/blob/main/skills/game-engines/roblox/scenario-roblox-vfx-audio/SKILL.md",
-      "installUrl": "https://github.com/scenario-labs/skills/tree/main/skills/game-engines/roblox/scenario-roblox-vfx-audio",
-      "error": ""
-    },
-    {
-      "entry": "skills/game-engines/unity/scenario-unity-2d/SKILL.md",
-      "path": "skills/game-engines/unity/scenario-unity-2d",
-      "name": "scenario-unity-2d",
-      "description": "",
-      "content": "",
-      "contentTruncated": false,
-      "sourceUrl": "https://github.com/scenario-labs/skills/blob/main/skills/game-engines/unity/scenario-unity-2d/SKILL.md",
-      "installUrl": "https://github.com/scenario-labs/skills/tree/main/skills/game-engines/unity/scenario-unity-2d",
-      "error": ""
-    },
-    {
-      "entry": "skills/game-engines/unity/scenario-unity-animation/SKILL.md",
-      "path": "skills/game-engines/unity/scenario-unity-animation",
-      "name": "scenario-unity-animation",
-      "description": "",
-      "content": "",
-      "contentTruncated": false,
-      "sourceUrl": "https://github.com/scenario-labs/skills/blob/main/skills/game-engines/unity/scenario-unity-animation/SKILL.md",
-      "installUrl": "https://github.com/scenario-labs/skills/tree/main/skills/game-engines/unity/scenario-unity-animation",
-      "error": ""
-    },
-    {
-      "entry": "skills/game-engines/unity/scenario-unity-architecture/SKILL.md",
-      "path": "skills/game-engines/unity/scenario-unity-architecture",
-      "name": "scenario-unity-architecture",
-      "description": "",
-      "content": "",
-      "contentTruncated": false,
-      "sourceUrl": "https://github.com/scenario-labs/skills/blob/main/skills/game-engines/unity/scenario-unity-architecture/SKILL.md",
-      "installUrl": "https://github.com/scenario-labs/skills/tree/main/skills/game-engines/unity/scenario-unity-architecture",
-      "error": ""
-    },
-    {
-      "entry": "skills/game-engines/unity/scenario-unity-expert/SKILL.md",
-      "path": "skills/game-engines/unity/scenario-unity-expert",
-      "name": "scenario-unity-expert",
-      "description": "",
-      "content": "",
-      "contentTruncated": false,
-      "sourceUrl": "https://github.com/scenario-labs/skills/blob/main/skills/game-engines/unity/scenario-unity-expert/SKILL.md",
-      "installUrl": "https://github.com/scenario-labs/skills/tree/main/skills/game-engines/unity/scenario-unity-expert",
       "error": ""
     }
   ]

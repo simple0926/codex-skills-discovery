@@ -564,6 +564,17 @@
       "error": ""
     },
     {
+      "entry": "plugins/backtesting/skills/blind-backtest-replication/SKILL.md",
+      "path": "plugins/backtesting/skills/blind-backtest-replication",
+      "name": "blind-backtest-replication",
+      "description": "",
+      "content": "",
+      "contentTruncated": false,
+      "sourceUrl": "https://github.com/tradermonty/claude-trading-skills/blob/main/plugins/backtesting/skills/blind-backtest-replication/SKILL.md",
+      "installUrl": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/backtesting/skills/blind-backtest-replication",
+      "error": ""
+    },
+    {
       "entry": "plugins/backtesting/skills/cross-sectional-edge-miner/SKILL.md",
       "path": "plugins/backtesting/skills/cross-sectional-edge-miner",
       "name": "cross-sectional-edge-miner",
@@ -663,6 +674,28 @@
       "error": ""
     },
     {
+      "entry": "plugins/backtesting/skills/execution-feasibility-analyzer/SKILL.md",
+      "path": "plugins/backtesting/skills/execution-feasibility-analyzer",
+      "name": "execution-feasibility-analyzer",
+      "description": "",
+      "content": "",
+      "contentTruncated": false,
+      "sourceUrl": "https://github.com/tradermonty/claude-trading-skills/blob/main/plugins/backtesting/skills/execution-feasibility-analyzer/SKILL.md",
+      "installUrl": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/backtesting/skills/execution-feasibility-analyzer",
+      "error": ""
+    },
+    {
+      "entry": "plugins/backtesting/skills/lookahead-bias-tester/SKILL.md",
+      "path": "plugins/backtesting/skills/lookahead-bias-tester",
+      "name": "lookahead-bias-tester",
+      "description": "",
+      "content": "",
+      "contentTruncated": false,
+      "sourceUrl": "https://github.com/tradermonty/claude-trading-skills/blob/main/plugins/backtesting/skills/lookahead-bias-tester/SKILL.md",
+      "installUrl": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/backtesting/skills/lookahead-bias-tester",
+      "error": ""
+    },
+    {
       "entry": "plugins/backtesting/skills/manifoldbt-backtester/SKILL.md",
       "path": "plugins/backtesting/skills/manifoldbt-backtester",
       "name": "manifoldbt-backtester",
@@ -696,6 +729,17 @@
       "error": ""
     },
     {
+      "entry": "plugins/backtesting/skills/rebound-episode-analyzer/SKILL.md",
+      "path": "plugins/backtesting/skills/rebound-episode-analyzer",
+      "name": "rebound-episode-analyzer",
+      "description": "",
+      "content": "",
+      "contentTruncated": false,
+      "sourceUrl": "https://github.com/tradermonty/claude-trading-skills/blob/main/plugins/backtesting/skills/rebound-episode-analyzer/SKILL.md",
+      "installUrl": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/backtesting/skills/rebound-episode-analyzer",
+      "error": ""
+    },
+    {
       "entry": "plugins/backtesting/skills/residual-edge-analyzer/SKILL.md",
       "path": "plugins/backtesting/skills/residual-edge-analyzer",
       "name": "residual-edge-analyzer",
@@ -704,6 +748,17 @@
       "contentTruncated": false,
       "sourceUrl": "https://github.com/tradermonty/claude-trading-skills/blob/main/plugins/backtesting/skills/residual-edge-analyzer/SKILL.md",
       "installUrl": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/backtesting/skills/residual-edge-analyzer",
+      "error": ""
+    },
+    {
+      "entry": "plugins/backtesting/skills/strategy-ablation-analyzer/SKILL.md",
+      "path": "plugins/backtesting/skills/strategy-ablation-analyzer",
+      "name": "strategy-ablation-analyzer",
+      "description": "",
+      "content": "",
+      "contentTruncated": false,
+      "sourceUrl": "https://github.com/tradermonty/claude-trading-skills/blob/main/plugins/backtesting/skills/strategy-ablation-analyzer/SKILL.md",
+      "installUrl": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/backtesting/skills/strategy-ablation-analyzer",
       "error": ""
     },
     {
@@ -1045,61 +1100,6 @@
       "contentTruncated": false,
       "sourceUrl": "https://github.com/tradermonty/claude-trading-skills/blob/main/plugins/screeners/skills/canslim-screener/SKILL.md",
       "installUrl": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/screeners/skills/canslim-screener",
-      "error": ""
-    },
-    {
-      "entry": "plugins/screeners/skills/dividend-growth-pullback-screener/SKILL.md",
-      "path": "plugins/screeners/skills/dividend-growth-pullback-screener",
-      "name": "dividend-growth-pullback-screener",
-      "description": "",
-      "content": "",
-      "contentTruncated": false,
-      "sourceUrl": "https://github.com/tradermonty/claude-trading-skills/blob/main/plugins/screeners/skills/dividend-growth-pullback-screener/SKILL.md",
-      "installUrl": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/screeners/skills/dividend-growth-pullback-screener",
-      "error": ""
-    },
-    {
-      "entry": "plugins/screeners/skills/dividend-growth-ranker/SKILL.md",
-      "path": "plugins/screeners/skills/dividend-growth-ranker",
-      "name": "dividend-growth-ranker",
-      "description": "",
-      "content": "",
-      "contentTruncated": false,
-      "sourceUrl": "https://github.com/tradermonty/claude-trading-skills/blob/main/plugins/screeners/skills/dividend-growth-ranker/SKILL.md",
-      "installUrl": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/screeners/skills/dividend-growth-ranker",
-      "error": ""
-    },
-    {
-      "entry": "plugins/screeners/skills/earnings-trade-analyzer/SKILL.md",
-      "path": "plugins/screeners/skills/earnings-trade-analyzer",
-      "name": "earnings-trade-analyzer",
-      "description": "",
-      "content": "",
-      "contentTruncated": false,
-      "sourceUrl": "https://github.com/tradermonty/claude-trading-skills/blob/main/plugins/screeners/skills/earnings-trade-analyzer/SKILL.md",
-      "installUrl": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/screeners/skills/earnings-trade-analyzer",
-      "error": ""
-    },
-    {
-      "entry": "plugins/screeners/skills/failed-rally-screener/SKILL.md",
-      "path": "plugins/screeners/skills/failed-rally-screener",
-      "name": "failed-rally-screener",
-      "description": "",
-      "content": "",
-      "contentTruncated": false,
-      "sourceUrl": "https://github.com/tradermonty/claude-trading-skills/blob/main/plugins/screeners/skills/failed-rally-screener/SKILL.md",
-      "installUrl": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/screeners/skills/failed-rally-screener",
-      "error": ""
-    },
-    {
-      "entry": "plugins/screeners/skills/finviz-screener/SKILL.md",
-      "path": "plugins/screeners/skills/finviz-screener",
-      "name": "finviz-screener",
-      "description": "",
-      "content": "",
-      "contentTruncated": false,
-      "sourceUrl": "https://github.com/tradermonty/claude-trading-skills/blob/main/plugins/screeners/skills/finviz-screener/SKILL.md",
-      "installUrl": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/screeners/skills/finviz-screener",
       "error": ""
     }
   ]
