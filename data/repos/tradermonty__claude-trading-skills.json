@@ -685,6 +685,17 @@
       "error": ""
     },
     {
+      "entry": "plugins/backtesting/skills/forward-test-designer/SKILL.md",
+      "path": "plugins/backtesting/skills/forward-test-designer",
+      "name": "forward-test-designer",
+      "description": "",
+      "content": "",
+      "contentTruncated": false,
+      "sourceUrl": "https://github.com/tradermonty/claude-trading-skills/blob/main/plugins/backtesting/skills/forward-test-designer/SKILL.md",
+      "installUrl": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/backtesting/skills/forward-test-designer",
+      "error": ""
+    },
+    {
       "entry": "plugins/backtesting/skills/lookahead-bias-tester/SKILL.md",
       "path": "plugins/backtesting/skills/lookahead-bias-tester",
       "name": "lookahead-bias-tester",
@@ -1089,17 +1100,6 @@
       "contentTruncated": false,
       "sourceUrl": "https://github.com/tradermonty/claude-trading-skills/blob/main/plugins/screeners/skills/breakout-trade-planner/SKILL.md",
       "installUrl": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/screeners/skills/breakout-trade-planner",
-      "error": ""
-    },
-    {
-      "entry": "plugins/screeners/skills/canslim-screener/SKILL.md",
-      "path": "plugins/screeners/skills/canslim-screener",
-      "name": "canslim-screener",
-      "description": "",
-      "content": "",
-      "contentTruncated": false,
-      "sourceUrl": "https://github.com/tradermonty/claude-trading-skills/blob/main/plugins/screeners/skills/canslim-screener/SKILL.md",
-      "installUrl": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/screeners/skills/canslim-screener",
       "error": ""
     }
   ]
