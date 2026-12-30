@@ -872,6 +872,17 @@
       "error": ""
     },
     {
+      "entry": "skills/discord/SKILL.md",
+      "path": "skills/discord",
+      "name": "discord",
+      "description": "",
+      "content": "",
+      "contentTruncated": false,
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills/discord/SKILL.md",
+      "installUrl": "https://github.com/paperclipai/paperclip/tree/master/skills/discord",
+      "error": ""
+    },
+    {
       "entry": "skills/microsoft-teams/SKILL.md",
       "path": "skills/microsoft-teams",
       "name": "microsoft-teams",
@@ -979,6 +990,17 @@
       "contentTruncated": false,
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills/suggestion-box/SKILL.md",
       "installUrl": "https://github.com/paperclipai/paperclip/tree/master/skills/suggestion-box",
+      "error": ""
+    },
+    {
+      "entry": "skills/telegram/SKILL.md",
+      "path": "skills/telegram",
+      "name": "telegram",
+      "description": "",
+      "content": "",
+      "contentTruncated": false,
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills/telegram/SKILL.md",
+      "installUrl": "https://github.com/paperclipai/paperclip/tree/master/skills/telegram",
       "error": ""
     }
   ]
