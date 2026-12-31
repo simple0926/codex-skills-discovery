@@ -696,6 +696,17 @@
       "error": ""
     },
     {
+      "entry": "plugins/backtesting/skills/intraday-market-state-builder/SKILL.md",
+      "path": "plugins/backtesting/skills/intraday-market-state-builder",
+      "name": "intraday-market-state-builder",
+      "description": "",
+      "content": "",
+      "contentTruncated": false,
+      "sourceUrl": "https://github.com/tradermonty/claude-trading-skills/blob/main/plugins/backtesting/skills/intraday-market-state-builder/SKILL.md",
+      "installUrl": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/backtesting/skills/intraday-market-state-builder",
+      "error": ""
+    },
+    {
       "entry": "plugins/backtesting/skills/lookahead-bias-tester/SKILL.md",
       "path": "plugins/backtesting/skills/lookahead-bias-tester",
       "name": "lookahead-bias-tester",
@@ -729,6 +740,17 @@
       "error": ""
     },
     {
+      "entry": "plugins/backtesting/skills/portfolio-ledger-reconciler/SKILL.md",
+      "path": "plugins/backtesting/skills/portfolio-ledger-reconciler",
+      "name": "portfolio-ledger-reconciler",
+      "description": "",
+      "content": "",
+      "contentTruncated": false,
+      "sourceUrl": "https://github.com/tradermonty/claude-trading-skills/blob/main/plugins/backtesting/skills/portfolio-ledger-reconciler/SKILL.md",
+      "installUrl": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/backtesting/skills/portfolio-ledger-reconciler",
+      "error": ""
+    },
+    {
       "entry": "plugins/backtesting/skills/quant-method-selector/SKILL.md",
       "path": "plugins/backtesting/skills/quant-method-selector",
       "name": "quant-method-selector",
@@ -759,6 +781,17 @@
       "contentTruncated": false,
       "sourceUrl": "https://github.com/tradermonty/claude-trading-skills/blob/main/plugins/backtesting/skills/residual-edge-analyzer/SKILL.md",
       "installUrl": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/backtesting/skills/residual-edge-analyzer",
+      "error": ""
+    },
+    {
+      "entry": "plugins/backtesting/skills/start-date-risk-analyzer/SKILL.md",
+      "path": "plugins/backtesting/skills/start-date-risk-analyzer",
+      "name": "start-date-risk-analyzer",
+      "description": "",
+      "content": "",
+      "contentTruncated": false,
+      "sourceUrl": "https://github.com/tradermonty/claude-trading-skills/blob/main/plugins/backtesting/skills/start-date-risk-analyzer/SKILL.md",
+      "installUrl": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/backtesting/skills/start-date-risk-analyzer",
       "error": ""
     },
     {
@@ -1067,39 +1100,6 @@
       "contentTruncated": false,
       "sourceUrl": "https://github.com/tradermonty/claude-trading-skills/blob/main/plugins/portfolio/skills/trading-skills-navigator/SKILL.md",
       "installUrl": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/portfolio/skills/trading-skills-navigator",
-      "error": ""
-    },
-    {
-      "entry": "plugins/portfolio/skills/volatility-target-sizer/SKILL.md",
-      "path": "plugins/portfolio/skills/volatility-target-sizer",
-      "name": "volatility-target-sizer",
-      "description": "",
-      "content": "",
-      "contentTruncated": false,
-      "sourceUrl": "https://github.com/tradermonty/claude-trading-skills/blob/main/plugins/portfolio/skills/volatility-target-sizer/SKILL.md",
-      "installUrl": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/portfolio/skills/volatility-target-sizer",
-      "error": ""
-    },
-    {
-      "entry": "plugins/portfolio/skills/weekly-performance-digest/SKILL.md",
-      "path": "plugins/portfolio/skills/weekly-performance-digest",
-      "name": "weekly-performance-digest",
-      "description": "",
-      "content": "",
-      "contentTruncated": false,
-      "sourceUrl": "https://github.com/tradermonty/claude-trading-skills/blob/main/plugins/portfolio/skills/weekly-performance-digest/SKILL.md",
-      "installUrl": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/portfolio/skills/weekly-performance-digest",
-      "error": ""
-    },
-    {
-      "entry": "plugins/screeners/skills/breakout-trade-planner/SKILL.md",
-      "path": "plugins/screeners/skills/breakout-trade-planner",
-      "name": "breakout-trade-planner",
-      "description": "",
-      "content": "",
-      "contentTruncated": false,
-      "sourceUrl": "https://github.com/tradermonty/claude-trading-skills/blob/main/plugins/screeners/skills/breakout-trade-planner/SKILL.md",
-      "installUrl": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/screeners/skills/breakout-trade-planner",
       "error": ""
     }
   ]
