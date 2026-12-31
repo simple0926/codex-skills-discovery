@@ -553,6 +553,17 @@
       "error": ""
     },
     {
+      "entry": "plugins/backtesting/skills/ai-trade-opportunity-ranker/SKILL.md",
+      "path": "plugins/backtesting/skills/ai-trade-opportunity-ranker",
+      "name": "ai-trade-opportunity-ranker",
+      "description": "",
+      "content": "",
+      "contentTruncated": false,
+      "sourceUrl": "https://github.com/tradermonty/claude-trading-skills/blob/main/plugins/backtesting/skills/ai-trade-opportunity-ranker/SKILL.md",
+      "installUrl": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/backtesting/skills/ai-trade-opportunity-ranker",
+      "error": ""
+    },
+    {
       "entry": "plugins/backtesting/skills/backtest-expert/SKILL.md",
       "path": "plugins/backtesting/skills/backtest-expert",
       "name": "backtest-expert",
@@ -696,6 +707,17 @@
       "error": ""
     },
     {
+      "entry": "plugins/backtesting/skills/genetic-strategy-search/SKILL.md",
+      "path": "plugins/backtesting/skills/genetic-strategy-search",
+      "name": "genetic-strategy-search",
+      "description": "",
+      "content": "",
+      "contentTruncated": false,
+      "sourceUrl": "https://github.com/tradermonty/claude-trading-skills/blob/main/plugins/backtesting/skills/genetic-strategy-search/SKILL.md",
+      "installUrl": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/backtesting/skills/genetic-strategy-search",
+      "error": ""
+    },
+    {
       "entry": "plugins/backtesting/skills/intraday-market-state-builder/SKILL.md",
       "path": "plugins/backtesting/skills/intraday-market-state-builder",
       "name": "intraday-market-state-builder",
@@ -737,6 +759,17 @@
       "contentTruncated": false,
       "sourceUrl": "https://github.com/tradermonty/claude-trading-skills/blob/main/plugins/backtesting/skills/mt5-robot-tester/SKILL.md",
       "installUrl": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/backtesting/skills/mt5-robot-tester",
+      "error": ""
+    },
+    {
+      "entry": "plugins/backtesting/skills/portfolio-complement-search/SKILL.md",
+      "path": "plugins/backtesting/skills/portfolio-complement-search",
+      "name": "portfolio-complement-search",
+      "description": "",
+      "content": "",
+      "contentTruncated": false,
+      "sourceUrl": "https://github.com/tradermonty/claude-trading-skills/blob/main/plugins/backtesting/skills/portfolio-complement-search/SKILL.md",
+      "installUrl": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/backtesting/skills/portfolio-complement-search",
       "error": ""
     },
     {
@@ -836,6 +869,28 @@
       "contentTruncated": false,
       "sourceUrl": "https://github.com/tradermonty/claude-trading-skills/blob/main/plugins/backtesting/skills/strategy-research-journal/SKILL.md",
       "installUrl": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/backtesting/skills/strategy-research-journal",
+      "error": ""
+    },
+    {
+      "entry": "plugins/backtesting/skills/strategy-robustness-tester/SKILL.md",
+      "path": "plugins/backtesting/skills/strategy-robustness-tester",
+      "name": "strategy-robustness-tester",
+      "description": "",
+      "content": "",
+      "contentTruncated": false,
+      "sourceUrl": "https://github.com/tradermonty/claude-trading-skills/blob/main/plugins/backtesting/skills/strategy-robustness-tester/SKILL.md",
+      "installUrl": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/backtesting/skills/strategy-robustness-tester",
+      "error": ""
+    },
+    {
+      "entry": "plugins/backtesting/skills/strategy-signal-library/SKILL.md",
+      "path": "plugins/backtesting/skills/strategy-signal-library",
+      "name": "strategy-signal-library",
+      "description": "",
+      "content": "",
+      "contentTruncated": false,
+      "sourceUrl": "https://github.com/tradermonty/claude-trading-skills/blob/main/plugins/backtesting/skills/strategy-signal-library/SKILL.md",
+      "installUrl": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/backtesting/skills/strategy-signal-library",
       "error": ""
     },
     {
@@ -1045,61 +1100,6 @@
       "contentTruncated": false,
       "sourceUrl": "https://github.com/tradermonty/claude-trading-skills/blob/main/plugins/portfolio/skills/skill-integration-tester/SKILL.md",
       "installUrl": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/portfolio/skills/skill-integration-tester",
-      "error": ""
-    },
-    {
-      "entry": "plugins/portfolio/skills/stockbee-setup-fluency-trainer/SKILL.md",
-      "path": "plugins/portfolio/skills/stockbee-setup-fluency-trainer",
-      "name": "stockbee-setup-fluency-trainer",
-      "description": "",
-      "content": "",
-      "contentTruncated": false,
-      "sourceUrl": "https://github.com/tradermonty/claude-trading-skills/blob/main/plugins/portfolio/skills/stockbee-setup-fluency-trainer/SKILL.md",
-      "installUrl": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/portfolio/skills/stockbee-setup-fluency-trainer",
-      "error": ""
-    },
-    {
-      "entry": "plugins/portfolio/skills/trade-hypothesis-ideator/SKILL.md",
-      "path": "plugins/portfolio/skills/trade-hypothesis-ideator",
-      "name": "trade-hypothesis-ideator",
-      "description": "",
-      "content": "",
-      "contentTruncated": false,
-      "sourceUrl": "https://github.com/tradermonty/claude-trading-skills/blob/main/plugins/portfolio/skills/trade-hypothesis-ideator/SKILL.md",
-      "installUrl": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/portfolio/skills/trade-hypothesis-ideator",
-      "error": ""
-    },
-    {
-      "entry": "plugins/portfolio/skills/trade-performance-coach/SKILL.md",
-      "path": "plugins/portfolio/skills/trade-performance-coach",
-      "name": "trade-performance-coach",
-      "description": "",
-      "content": "",
-      "contentTruncated": false,
-      "sourceUrl": "https://github.com/tradermonty/claude-trading-skills/blob/main/plugins/portfolio/skills/trade-performance-coach/SKILL.md",
-      "installUrl": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/portfolio/skills/trade-performance-coach",
-      "error": ""
-    },
-    {
-      "entry": "plugins/portfolio/skills/trader-memory-core/SKILL.md",
-      "path": "plugins/portfolio/skills/trader-memory-core",
-      "name": "trader-memory-core",
-      "description": "",
-      "content": "",
-      "contentTruncated": false,
-      "sourceUrl": "https://github.com/tradermonty/claude-trading-skills/blob/main/plugins/portfolio/skills/trader-memory-core/SKILL.md",
-      "installUrl": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/portfolio/skills/trader-memory-core",
-      "error": ""
-    },
-    {
-      "entry": "plugins/portfolio/skills/trading-skills-navigator/SKILL.md",
-      "path": "plugins/portfolio/skills/trading-skills-navigator",
-      "name": "trading-skills-navigator",
-      "description": "",
-      "content": "",
-      "contentTruncated": false,
-      "sourceUrl": "https://github.com/tradermonty/claude-trading-skills/blob/main/plugins/portfolio/skills/trading-skills-navigator/SKILL.md",
-      "installUrl": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/portfolio/skills/trading-skills-navigator",
       "error": ""
     }
   ]

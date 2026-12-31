@@ -135,6 +135,17 @@
       "error": ""
     },
     {
+      "entry": "docs/.mintlify/skills/hyperframes-docs/SKILL.md",
+      "path": "docs/.mintlify/skills/hyperframes-docs",
+      "name": "hyperframes-docs",
+      "description": "",
+      "content": "",
+      "contentTruncated": false,
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/docs/.mintlify/skills/hyperframes-docs/SKILL.md",
+      "installUrl": "https://github.com/heygen-com/hyperframes/tree/main/docs/.mintlify/skills/hyperframes-docs",
+      "error": ""
+    },
+    {
       "entry": "registry/blocks/canopy-part-title/SKILL.md",
       "path": "registry/blocks/canopy-part-title",
       "name": "canopy-part-title",
