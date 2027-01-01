@@ -465,6 +465,17 @@
       "error": ""
     },
     {
+      "entry": "packages/daemon/specs/agents/shared/skills/core/setting-up-urgent-texts/SKILL.md",
+      "path": "packages/daemon/specs/agents/shared/skills/core/setting-up-urgent-texts",
+      "name": "setting-up-urgent-texts",
+      "description": "",
+      "content": "",
+      "contentTruncated": false,
+      "sourceUrl": "https://github.com/mvschwarz/openrig/blob/main/packages/daemon/specs/agents/shared/skills/core/setting-up-urgent-texts/SKILL.md",
+      "installUrl": "https://github.com/mvschwarz/openrig/tree/main/packages/daemon/specs/agents/shared/skills/core/setting-up-urgent-texts",
+      "error": ""
+    },
+    {
       "entry": "packages/daemon/specs/agents/shared/skills/core/specification-system/SKILL.md",
       "path": "packages/daemon/specs/agents/shared/skills/core/specification-system",
       "name": "specification-system",
@@ -894,6 +905,17 @@
       "error": ""
     },
     {
+      "entry": "skills/_canonical/core/setting-up-urgent-texts/SKILL.md",
+      "path": "skills/_canonical/core/setting-up-urgent-texts",
+      "name": "setting-up-urgent-texts",
+      "description": "",
+      "content": "",
+      "contentTruncated": false,
+      "sourceUrl": "https://github.com/mvschwarz/openrig/blob/main/skills/_canonical/core/setting-up-urgent-texts/SKILL.md",
+      "installUrl": "https://github.com/mvschwarz/openrig/tree/main/skills/_canonical/core/setting-up-urgent-texts",
+      "error": ""
+    },
+    {
       "entry": "skills/_canonical/core/specification-system/SKILL.md",
       "path": "skills/_canonical/core/specification-system",
       "name": "specification-system",
@@ -1078,28 +1100,6 @@
       "contentTruncated": false,
       "sourceUrl": "https://github.com/mvschwarz/openrig/blob/main/skills/_canonical/process/context-engineering/SKILL.md",
       "installUrl": "https://github.com/mvschwarz/openrig/tree/main/skills/_canonical/process/context-engineering",
-      "error": ""
-    },
-    {
-      "entry": "skills/_canonical/process/dogfood/SKILL.md",
-      "path": "skills/_canonical/process/dogfood",
-      "name": "dogfood",
-      "description": "",
-      "content": "",
-      "contentTruncated": false,
-      "sourceUrl": "https://github.com/mvschwarz/openrig/blob/main/skills/_canonical/process/dogfood/SKILL.md",
-      "installUrl": "https://github.com/mvschwarz/openrig/tree/main/skills/_canonical/process/dogfood",
-      "error": ""
-    },
-    {
-      "entry": "skills/_canonical/process/frontend-design/SKILL.md",
-      "path": "skills/_canonical/process/frontend-design",
-      "name": "frontend-design",
-      "description": "",
-      "content": "",
-      "contentTruncated": false,
-      "sourceUrl": "https://github.com/mvschwarz/openrig/blob/main/skills/_canonical/process/frontend-design/SKILL.md",
-      "installUrl": "https://github.com/mvschwarz/openrig/tree/main/skills/_canonical/process/frontend-design",
       "error": ""
     }
   ]
