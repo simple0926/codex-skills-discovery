@@ -256,6 +256,83 @@
       "error": ""
     },
     {
+      "entry": "skills/handover/embedded-captions/SKILL.md",
+      "path": "skills/handover/embedded-captions",
+      "name": "embedded-captions",
+      "description": "",
+      "content": "",
+      "contentTruncated": false,
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/handover/embedded-captions/SKILL.md",
+      "installUrl": "https://github.com/heygen-com/hyperframes/tree/main/skills/handover/embedded-captions",
+      "error": ""
+    },
+    {
+      "entry": "skills/handover/general-video/SKILL.md",
+      "path": "skills/handover/general-video",
+      "name": "general-video",
+      "description": "",
+      "content": "",
+      "contentTruncated": false,
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/handover/general-video/SKILL.md",
+      "installUrl": "https://github.com/heygen-com/hyperframes/tree/main/skills/handover/general-video",
+      "error": ""
+    },
+    {
+      "entry": "skills/handover/hyperframes-animation/SKILL.md",
+      "path": "skills/handover/hyperframes-animation",
+      "name": "hyperframes-animation",
+      "description": "",
+      "content": "",
+      "contentTruncated": false,
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/handover/hyperframes-animation/SKILL.md",
+      "installUrl": "https://github.com/heygen-com/hyperframes/tree/main/skills/handover/hyperframes-animation",
+      "error": ""
+    },
+    {
+      "entry": "skills/handover/motion-graphics/SKILL.md",
+      "path": "skills/handover/motion-graphics",
+      "name": "motion-graphics",
+      "description": "",
+      "content": "",
+      "contentTruncated": false,
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/handover/motion-graphics/SKILL.md",
+      "installUrl": "https://github.com/heygen-com/hyperframes/tree/main/skills/handover/motion-graphics",
+      "error": ""
+    },
+    {
+      "entry": "skills/handover/music-to-video/SKILL.md",
+      "path": "skills/handover/music-to-video",
+      "name": "music-to-video",
+      "description": "",
+      "content": "",
+      "contentTruncated": false,
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/handover/music-to-video/SKILL.md",
+      "installUrl": "https://github.com/heygen-com/hyperframes/tree/main/skills/handover/music-to-video",
+      "error": ""
+    },
+    {
+      "entry": "skills/handover/pr-to-video/SKILL.md",
+      "path": "skills/handover/pr-to-video",
+      "name": "pr-to-video",
+      "description": "",
+      "content": "",
+      "contentTruncated": false,
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/handover/pr-to-video/SKILL.md",
+      "installUrl": "https://github.com/heygen-com/hyperframes/tree/main/skills/handover/pr-to-video",
+      "error": ""
+    },
+    {
+      "entry": "skills/handover/product-launch-video/SKILL.md",
+      "path": "skills/handover/product-launch-video",
+      "name": "product-launch-video",
+      "description": "",
+      "content": "",
+      "contentTruncated": false,
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/handover/product-launch-video/SKILL.md",
+      "installUrl": "https://github.com/heygen-com/hyperframes/tree/main/skills/handover/product-launch-video",
+      "error": ""
+    },
+    {
       "entry": "skills/hyperframes-cli/SKILL.md",
       "path": "skills/hyperframes-cli",
       "name": "hyperframes-cli",
